@@ -56,6 +56,119 @@ pmp:
       - sex dungeon
       - barn
       - laboratory
+      nsfw:
+      - bedroom
+      - hotel room
+      - messy room
+      - otaku room
+      - bathroom
+      - bathtub
+      - shower
+      - living room
+      - kitchen
+      - dining room
+      - closet
+      - attic
+      - basement
+      - laundry room
+      - storage room
+      - break room
+      - changing room
+      - dressing room
+      - fitting room
+      - locker room
+      - gym storeroom
+      - gym
+      - studio
+      - green room
+      - stage
+      - ballroom
+      - throne room
+      - dungeon
+      - sex dungeon
+      - prison cell
+      - barn
+      - garage
+      - workshop
+      - library
+      - office
+      - cubicle
+      - staff room
+      - nightclub
+      - bar
+      - saloon
+      - izakaya
+      - tavern
+      - casino
+      - hotel
+      - apartment
+      - house
+      - onsen
+      - restaurant
+      - cafe
+      - movie theater
+      - theater
+      - arcade
+      - castle
+      - warehouse
+      - sex shop
+      - slave market
+      - mall
+      - beach
+      - shore
+      - seaside
+      - lakeside
+      - ocean
+      - water
+      - lake
+      - pond
+      - river
+      - stream
+      - waterfall
+      - forest
+      - bamboo forest
+      - jungle
+      - meadow
+      - field
+      - flower field
+      - wheat field
+      - garden
+      - greenhouse
+      - park
+      - nature
+      - island
+      - cave
+      - cliff
+      - oasis
+      - ruins
+      - gazebo
+      - fountain
+      - pier
+      - dock
+      - jetty
+      - bridge
+      - rope bridge
+      - wooden bridge
+      - treehouse
+      - shack
+      - hut
+      - rooftop
+      - alley
+      - street
+      - path
+      - dirt road
+      - urban
+      - city
+      - town
+      - village
+      - rural
+      - parking lot
+      - tunnel
+      - stable
+      - ship
+      - public
+      - inside
+      - outside
       outdoor:
       - beach
       - shore

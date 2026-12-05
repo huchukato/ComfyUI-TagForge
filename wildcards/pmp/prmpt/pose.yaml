@@ -35,6 +35,17 @@ pmp:
       - reclining
       - squatting
       - upside-down
+      poses_ref:
+      - standing
+      - standing, legs apart
+      - standing, hand on hip
+      - standing, hands on hips
+      - standing, arms crossed
+      - standing, arms behind back
+      - standing, arms behind head
+      - standing, arms up
+      - standing on one leg
+      - contrapposto
       poses_body_parts:
       - crossed ankles
       - folded

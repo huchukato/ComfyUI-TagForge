@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.5.0 — 2026-12-05
+- Pony negative preset: added `signature, loli, child`
+- Bundled wildcards resynced from Garage: `blwjob*` replaced by `stimulation`/`finishing` sets, new `prmpt/body` list, `clths` regrouped into types/man/actions/nudity, `light` split into day/dusk/night pools, `act/mf` split into sex/stmltn/fnshng, refreshed char lists
+
 ## 2.4.0 — 2026-12-05
 - Bundled wildcards resynced from Garage: new `rndm/` hub (char/act/scene recipe wildcards), `blwjobclean/` set, `ltx/` + `qwen21/` folders, `camera/` + `artstyle/` + `eyes/` lists; dropped `imgcmp` and `styles` mixed lists
 

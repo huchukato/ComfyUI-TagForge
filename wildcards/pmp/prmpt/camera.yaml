@@ -13,6 +13,11 @@ pmp:
       - close-up
       - cut-in
       - profile
+      shots_ref:
+      - full body
+      - cowboy shot
+      - upper body
+      - portrait
       vwngl:
       - dutch angle
       - from above

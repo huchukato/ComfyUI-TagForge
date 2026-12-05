@@ -14,7 +14,7 @@ class WildcardProcessorNode:
         },
         "Pony": {
             "positive": "score_9, score_8_up, score_7_up",
-            "negative": "score_6, score_5, score_4, worst quality, low quality, ugly, malformed, bad anatomy, grayscale, watermark",
+            "negative": "score_6, score_5, score_4, worst quality, low quality, ugly, malformed, bad anatomy, grayscale, watermark, signature, loli, child",
         },
         "Illustrious": {
             "positive": "masterwork, masterpiece, best quality, detailed, high detail, very aesthetic",

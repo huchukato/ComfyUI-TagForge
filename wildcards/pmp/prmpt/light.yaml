@@ -1,97 +1,105 @@
 pmp:
   prmpt:
     light:
-      dark:
-      - shade
-      - tree shade
-      - shadow
-      - colored shadow
-      - window shadow
-      - dark
-      - darkness
       direction:
       - backlighting
       - sidelighting
       - underlighting
-      lightning:
+      neutral:
       - accent lighting
-      - ambient artificial light
       - ambient lighting
-      - ambient natural light
       - background light
       - backlight
-      - bioluminescent details
-      - bright neon lighting
-      - candlelight
-      - chiaroscuro
+      - bloom
       - diffusion lighting
-      - direct flash photography
       - fill light
       - flat lighting
       - front lighting
-      - gel lighting
-      - hard shadows
       - iridescent lighting
       - key light
-      - luminescence
-      - mood lighting
-      - open shade lighting
-      - radiant god rays
       - rim light
-      - silhouetted against the bright window
       - soft bounced lighting
       - soft diffused lighting
       - soft fill lighting
-      - soft natural lighting
       - specular lighting
       - strong side key lights
-      - warm golden hour lighting
-      misc:
-      - muzzle flash
-      - headlight
-      - floodlights
-      - flare
-      - ultraviolet light
-      - glowing headgear
-      source:
-      - sun
-      - moon
-      - glowstick
-      - lamp
-      - desk lamp
-      - lamppost
-      - wall lamp
-      - torch
-      - fire
-      - embers
-      - flashlight
-      - lantern
-      - oil lamp
-      - wooden lantern
-      - ceiling light
-      - chandelier
-      - candlelight
-      time:
-      - morning
-      - dawn
-      - twilight
-      - sunrise
-      - day
-      - evening
-      - sunset
-      - twilight
-      - dusk
-      - night
-      type:
-      - bloom
-      - sunlight
-      - sunbeam
-      - dappled sunlight
-      - moonlight
-      - spotlight
-      - stage lights
-      - caustics
-      - crack of light
-      - refraction
-      - light rays
-      - dim lighting
+      day:
+        time:
+        - morning
+        - dawn
+        - sunrise
+        - day
+        lit:
+        - sun
+        - sunlight
+        - sunbeam
+        - dappled sunlight
+        - caustics
+        - refraction
+        - light rays
+        - ambient natural light
+        - hard shadows
+        - open shade lighting
+        - radiant god rays
+        - silhouetted against the bright window
+        - soft natural lighting
+        - flare
+        dark:
+        - shade
+        - tree shade
+        - shadow
+        - colored shadow
+        - window shadow
+      dusk:
+        time:
+        - evening
+        - sunset
+        - dusk
+        - twilight
+        lit:
+        - warm golden hour lighting
+        - radiant god rays
+        - light rays
+        - chiaroscuro
+      night:
+        lit:
+        - moonlight
+        - spotlight
+        - stage lights
+        - crack of light
+        - dim lighting
+        - candlelight
+        - bright neon lighting
+        - bioluminescent details
+        - chiaroscuro
+        - direct flash photography
+        - gel lighting
+        - luminescence
+        - mood lighting
+        src:
+        - moon
+        - lamp
+        - desk lamp
+        - lamppost
+        - wall lamp
+        - torch
+        - fire
+        - embers
+        - flashlight
+        - lantern
+        - oil lamp
+        - wooden lantern
+        - ceiling light
+        - chandelier
+        - glowstick
+        misc:
+        - muzzle flash
+        - headlight
+        - floodlights
+        - ultraviolet light
+        - glowing headgear
+        dark:
+        - dark
+        - darkness
+        - shadow
+        - colored shadow
