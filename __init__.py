@@ -35,10 +35,10 @@ _GARAGE_WILDCARDS = (
     "pmp/actffm.yaml",
     "pmp/actmmf.yaml",
     "pmp/actsolo.yaml",
-    "pmp/blwjob.yaml",
-    "pmp/blwjobclean.yaml",
+    "pmp/finishing.yaml",
     "pmp/prmpt/acc.yaml",
     "pmp/prmpt/artstyle.yaml",
+    "pmp/prmpt/body.yaml",
     "pmp/prmpt/camera.yaml",
     "pmp/prmpt/char.yaml",
     "pmp/prmpt/clths.yaml",
@@ -51,6 +51,7 @@ _GARAGE_WILDCARDS = (
     "pmp/prmpt/light.yaml",
     "pmp/prmpt/pose.yaml",
     "pmp/rndm.yaml",
+    "pmp/stimulation.yaml",
     "qwen21/edit.yaml",
 )
 

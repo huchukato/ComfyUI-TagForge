@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.5.1 — 2026-12-05
+- Bundled wildcards resynced from Garage: per-act expression slots, `eyexprss` pool (char blocks now physical-only), `light` day/night/dusk weights, `ftjb` reframed, `ff/futa` scene fix (`2girls, futa with female`), solo-scene `shot`/`lens` 50/50, `exprss` merged into `nsfw` + new `sfx`, `mth` split into stmltn/fnshng, western char lists purged of minors
+- Fallback wildcard list in `__init__.py` updated to current file set (stimulation/finishing/body replace blwjob*)
+
 ## 2.5.0 — 2026-12-05
 - Pony negative preset: added `signature, loli, child`
 - Bundled wildcards resynced from Garage: `blwjob*` replaced by `stimulation`/`finishing` sets, new `prmpt/body` list, `clths` regrouped into types/man/actions/nudity, `light` split into day/dusk/night pools, `act/mf` split into sex/stmltn/fnshng, refreshed char lists

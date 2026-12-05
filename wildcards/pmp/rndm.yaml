@@ -6,24 +6,24 @@ pmp:
       female-lb:
       - '{1::__pmp/prmpt/char/favchar__|3::__pmp/prmpt/char/1girl-anime__|1::__pmp/prmpt/char/1girl-west__}, large breasts'
       generic:
-      - 1girl, __pmp/prmpt/hair/haircolor__, __pmp/prmpt/hair/hairstyles__, __pmp/prmpt/hair/hairTexture__, __pmp/prmpt/eyes/eyecolor__, __pmp/prmpt/eyes/eyeshape__, {slim|athletic|curvy|average} body, {small|medium|large|huge} breasts, {petite|tall|average height|short}
+      - 1girl, __pmp/prmpt/hair/haircolor__, __pmp/prmpt/hair/hairstyles__, __pmp/prmpt/hair/hairTexture__, __pmp/prmpt/eyes/eyecolor__, {slim|athletic|curvy|average} body, {small|medium|large|huge} breasts, {petite|tall|average height|short}
       braz:
-      - 1girl, __pmp/prmpt/hair/haircolor__, __pmp/prmpt/hair/hairstyles__, __pmp/prmpt/hair/hairTexture__, __pmp/prmpt/eyes/eyecolor__, __pmp/prmpt/eyes/eyeshape__, large breasts, {tall|average height|short}
+      - 1girl, __pmp/prmpt/hair/haircolor__, __pmp/prmpt/hair/hairstyles__, __pmp/prmpt/hair/hairTexture__, __pmp/prmpt/eyes/eyecolor__, large breasts, {tall|average height|short}
       male:
       - '{__pmp/prmpt/char/1boy-anime__|__pmp/prmpt/char/1boy-west__}'
-      - 1boy, __pmp/prmpt/hair/haircolor__, __pmp/prmpt/hair/hairstyles_m__, __pmp/prmpt/hair/hairTexture__, __pmp/prmpt/eyes/eyecolor__, __pmp/prmpt/eyes/eyeshape__, {slim|athletic|muscular|lean} body, {tall|average height|short}{1::, __pmp/prmpt/exprss/facialhair__|9::}
+      - 1boy, __pmp/prmpt/hair/haircolor__, __pmp/prmpt/hair/hairstyles_m__, __pmp/prmpt/hair/hairTexture__, __pmp/prmpt/eyes/eyecolor__, {slim|athletic|muscular|lean} body, {tall|average height|short}{1::, __pmp/prmpt/exprss/facialhair__|9::}
       male-nsfw:
       - 1boy, __pmp/prmpt/body/pns__{3::, __pmp/prmpt/clths/man__|7::}
       futa:
-      - '{2::__pmp/rndm/char/female-lb__|2::__pmp/rndm/char/braz__|1::__pmp/rndm/char/gothg-lb__}, futanari, __pmp/prmpt/body/pns__'
+      - '1futa, {2::__pmp/rndm/char/female-lb__|2::__pmp/rndm/char/braz__|1::__pmp/rndm/char/gothg-lb__}, futanari, __pmp/prmpt/body/pns__'
       gothg:
-      - 1girl, gothic, __pmp/prmpt/hair/haircolor__, __pmp/prmpt/hair/hairstyles__, __pmp/prmpt/hair/hairTexture__, __pmp/prmpt/eyes/eyecolor__, __pmp/prmpt/eyes/eyeshape__, pale skin, black lipstick, heavy eyeliner, black nail polish, spiked choker, fishnets, {slim|athletic|curvy|average} body, {small|medium|large|huge} breasts, __pmp/prmpt/acc/pierctat__
-      - 1girl, gothic lolita, __pmp/prmpt/hair/haircolor__, __pmp/prmpt/hair/hairstyles__, __pmp/prmpt/hair/hairTexture__, __pmp/prmpt/eyes/eyecolor__, __pmp/prmpt/eyes/eyeshape__, pale skin, black lipstick, heavy makeup, black nail polish, cross earrings, {slim|athletic|curvy|average} body, {small|medium|large|huge} breasts, __pmp/prmpt/acc/piercngs_visible__, __pmp/prmpt/acc/tattoof__
-      - 1girl, punk, __pmp/prmpt/hair/haircolor__, __pmp/prmpt/hair/hairstyles__, __pmp/prmpt/hair/hairTexture__, __pmp/prmpt/eyes/eyecolor__, __pmp/prmpt/eyes/eyeshape__, pale skin, smudged eyeliner, black nail polish, torn clothes, {slim|athletic|curvy|average} body, {small|medium|large|huge} breasts, __pmp/prmpt/acc/piercngs_visible__, __pmp/prmpt/acc/piercngs_visible__, __pmp/prmpt/acc/tattoof__
+      - 1girl, gothic, __pmp/prmpt/hair/haircolor__, __pmp/prmpt/hair/hairstyles__, __pmp/prmpt/hair/hairTexture__, __pmp/prmpt/eyes/eyecolor__, pale skin, black lipstick, heavy eyeliner, black nail polish, spiked choker, fishnets, {slim|athletic|curvy|average} body, {small|medium|large|huge} breasts, __pmp/prmpt/acc/pierctat__
+      - 1girl, gothic lolita, __pmp/prmpt/hair/haircolor__, __pmp/prmpt/hair/hairstyles__, __pmp/prmpt/hair/hairTexture__, __pmp/prmpt/eyes/eyecolor__, pale skin, black lipstick, heavy makeup, black nail polish, cross earrings, {slim|athletic|curvy|average} body, {small|medium|large|huge} breasts, __pmp/prmpt/acc/piercngs_visible__, __pmp/prmpt/acc/tattoof__
+      - 1girl, punk, __pmp/prmpt/hair/haircolor__, __pmp/prmpt/hair/hairstyles__, __pmp/prmpt/hair/hairTexture__, __pmp/prmpt/eyes/eyecolor__, pale skin, smudged eyeliner, black nail polish, torn clothes, {slim|athletic|curvy|average} body, {small|medium|large|huge} breasts, __pmp/prmpt/acc/piercngs_visible__, __pmp/prmpt/acc/piercngs_visible__, __pmp/prmpt/acc/tattoof__
       gothg-lb:
-      - 1girl, gothic, __pmp/prmpt/hair/haircolor__, __pmp/prmpt/hair/hairstyles__, __pmp/prmpt/hair/hairTexture__, __pmp/prmpt/eyes/eyecolor__, __pmp/prmpt/eyes/eyeshape__, pale skin, black lipstick, heavy eyeliner, black nail polish, spiked choker, fishnets, {slim|athletic|curvy|average} body, large breasts, __pmp/prmpt/acc/pierctat__
-      - 1girl, gothic lolita, __pmp/prmpt/hair/haircolor__, __pmp/prmpt/hair/hairstyles__, __pmp/prmpt/hair/hairTexture__, __pmp/prmpt/eyes/eyecolor__, __pmp/prmpt/eyes/eyeshape__, pale skin, black lipstick, heavy makeup, black nail polish, cross earrings, {slim|athletic|curvy|average} body, large breasts, __pmp/prmpt/acc/piercngs_visible__, __pmp/prmpt/acc/tattoof__
-      - 1girl, punk, __pmp/prmpt/hair/haircolor__, __pmp/prmpt/hair/hairstyles__, __pmp/prmpt/hair/hairTexture__, __pmp/prmpt/eyes/eyecolor__, __pmp/prmpt/eyes/eyeshape__, pale skin, smudged eyeliner, black nail polish, torn clothes, {slim|athletic|curvy|average} body, large breasts, __pmp/prmpt/acc/piercngs_visible__, __pmp/prmpt/acc/piercngs_visible__, __pmp/prmpt/acc/tattoof__
+      - 1girl, gothic, __pmp/prmpt/hair/haircolor__, __pmp/prmpt/hair/hairstyles__, __pmp/prmpt/hair/hairTexture__, __pmp/prmpt/eyes/eyecolor__, pale skin, black lipstick, heavy eyeliner, black nail polish, spiked choker, fishnets, {slim|athletic|curvy|average} body, large breasts, __pmp/prmpt/acc/pierctat__
+      - 1girl, gothic lolita, __pmp/prmpt/hair/haircolor__, __pmp/prmpt/hair/hairstyles__, __pmp/prmpt/hair/hairTexture__, __pmp/prmpt/eyes/eyecolor__, pale skin, black lipstick, heavy makeup, black nail polish, cross earrings, {slim|athletic|curvy|average} body, large breasts, __pmp/prmpt/acc/piercngs_visible__, __pmp/prmpt/acc/tattoof__
+      - 1girl, punk, __pmp/prmpt/hair/haircolor__, __pmp/prmpt/hair/hairstyles__, __pmp/prmpt/hair/hairTexture__, __pmp/prmpt/eyes/eyecolor__, pale skin, smudged eyeliner, black nail polish, torn clothes, {slim|athletic|curvy|average} body, large breasts, __pmp/prmpt/acc/piercngs_visible__, __pmp/prmpt/acc/piercngs_visible__, __pmp/prmpt/acc/tattoof__
     clth:
     - '{__pmp/prmpt/clths/types/general__|__pmp/prmpt/clths/types/dresses__|__pmp/prmpt/clths/types/lingerie__}'
     clth-nsfw:
@@ -67,9 +67,9 @@ pmp:
         sex:
         - '{__pmp/act/amzn__|__pmp/act/cwg__|__pmp/act/dgy__|__pmp/act/flnlsn__|__pmp/act/frmbhd__|__pmp/act/lglft__|__pmp/act/lgsup__|__pmp/act/lkfrntfrmbhd__|__pmp/act/miss__|__pmp/act/missFt__|__pmp/act/missdyn__|__pmp/act/nrsing__|__pmp/act/pldrvr__|__pmp/act/rvscwg__|__pmp/act/rvssus__|__pmp/act/rvsupstrdle__|__pmp/act/spng__|__pmp/act/straddle__|__pmp/act/sus__|__pmp/act/upstrdle__}'
         stmltn:
-        - '{__pmp/stmltn/blwjb__|__pmp/stmltn/hndjb__|__pmp/stmltn/pzr__|__pmp/stmltn/tngjb__|__pmp/stmltn/ftjb__|__pmp/stmltn/btjb__|__pmp/stmltn/jbs__|__pmp/stmltn/grp__|__pmp/stmltn/orlhr__|__pmp/stmltn/mtl__}'
+        - '{__pmp/stmltn/blwjb__|__pmp/stmltn/hndjb__|__pmp/stmltn/pzr__|__pmp/stmltn/tngjb__|__pmp/stmltn/ftjb__|__pmp/stmltn/btjb__|__pmp/stmltn/jbs__|__pmp/stmltn/grp__|__pmp/stmltn/orlhr__|__pmp/stmltn/mth__|__pmp/stmltn/mtl__}'
         fnshng:
-        - '{__pmp/fnshng/blwjb__|__pmp/fnshng/hndjb__|__pmp/fnshng/hndjb_cmntng__|__pmp/fnshng/pzr__|__pmp/fnshng/sidecum__|__pmp/fnshng/tngjb__|__pmp/fnshng/ftjb__|__pmp/fnshng/btjb__|__pmp/fnshng/jbs__|__pmp/fnshng/grp__|__pmp/fnshng/mtl__}'
+        - '{__pmp/fnshng/blwjb__|__pmp/fnshng/hndjb__|__pmp/fnshng/hndjb_cmntng__|__pmp/fnshng/pzr__|__pmp/fnshng/sidecum__|__pmp/fnshng/tngjb__|__pmp/fnshng/ftjb__|__pmp/fnshng/btjb__|__pmp/fnshng/jbs__|__pmp/fnshng/grp__|__pmp/fnshng/mth__|__pmp/fnshng/mtl__}'
       ffm:
       - '{__pmp/actffm/coop_fellatio__|__pmp/actffm/coop_paizuri__|__pmp/actffm/coop_tngjb__|__pmp/actffm/coop_various__}'
       mmf:
@@ -77,17 +77,17 @@ pmp:
     scene:
       solo:
         base:
-        - __pmp/rndm/shot__, __pmp/rndm/angle__, __pmp/rndm/lctns__, __pmp/rndm/light__, __pmp/rndm/char/generic__, __pmp/rndm/clth__, __pmp/rndm/pose__
+        - '{__pmp/rndm/shot__|__pmp/rndm/lens__}, __pmp/rndm/angle__, __pmp/rndm/lctns__, __pmp/rndm/light__, __pmp/rndm/char/generic__, __pmp/rndm/clth__, __pmp/rndm/pose__'
         tease:
-        - __pmp/rndm/shot__, __pmp/rndm/angle__, __pmp/rndm/lctns-nsfw__, __pmp/rndm/light__, {2::__pmp/rndm/char/female-lb__|2::__pmp/rndm/char/braz__|1::__pmp/rndm/char/gothg-lb__}, __pmp/rndm/clth-nsfw__, __pmp/rndm/clth-attire__, __pmp/actsolo/slfthng__
+        - '{__pmp/rndm/shot__|__pmp/rndm/lens__}, __pmp/rndm/angle__, __pmp/rndm/lctns-nsfw__, __pmp/rndm/light__, {2::__pmp/rndm/char/female-lb__|2::__pmp/rndm/char/braz__|1::__pmp/rndm/char/gothg-lb__}, __pmp/rndm/clth-nsfw__, __pmp/rndm/clth-attire__, __pmp/actsolo/slfthng__'
         pose:
-        - __pmp/rndm/shot__, __pmp/rndm/angle__, __pmp/rndm/lctns-nsfw__, __pmp/rndm/light__, {2::__pmp/rndm/char/female-lb__|2::__pmp/rndm/char/braz__|1::__pmp/rndm/char/gothg-lb__}, __pmp/rndm/clth-nsfw__, __pmp/rndm/clth-attire__, __pmp/prmpt/pose/poses_solo_erotic__
+        - '{__pmp/rndm/shot__|__pmp/rndm/lens__}, __pmp/rndm/angle__, __pmp/rndm/lctns-nsfw__, __pmp/rndm/light__, {2::__pmp/rndm/char/female-lb__|2::__pmp/rndm/char/braz__|1::__pmp/rndm/char/gothg-lb__}, __pmp/rndm/clth-nsfw__, __pmp/rndm/clth-attire__, __pmp/prmpt/pose/poses_solo_erotic__'
         brst:
-        - __pmp/rndm/shot__, __pmp/rndm/angle__, __pmp/rndm/lctns-nsfw__, __pmp/rndm/light__, {2::__pmp/rndm/char/female-lb__|2::__pmp/rndm/char/braz__|1::__pmp/rndm/char/gothg-lb__}, __pmp/rndm/clth-nsfw__, __pmp/prmpt/clths/nudity/breasts__, __pmp/actsolo/brstplng__
+        - '{__pmp/rndm/shot__|__pmp/rndm/lens__}, __pmp/rndm/angle__, __pmp/rndm/lctns-nsfw__, __pmp/rndm/light__, {2::__pmp/rndm/char/female-lb__|2::__pmp/rndm/char/braz__|1::__pmp/rndm/char/gothg-lb__}, __pmp/rndm/clth-nsfw__, __pmp/prmpt/clths/nudity/breasts__, __pmp/actsolo/brstplng__'
         mst:
-        - __pmp/rndm/shot__, __pmp/rndm/angle__, __pmp/rndm/lctns-nsfw__, __pmp/rndm/light__, {2::__pmp/rndm/char/female-lb__|2::__pmp/rndm/char/braz__|1::__pmp/rndm/char/gothg-lb__}, __pmp/rndm/clth-nsfw__, __pmp/prmpt/clths/nudity/genitals__, {__pmp/actsolo/mstrbtng__|__pmp/actsolo/mstrbtng_obj__}
+        - '{__pmp/rndm/shot__|__pmp/rndm/lens__}, __pmp/rndm/angle__, __pmp/rndm/lctns-nsfw__, __pmp/rndm/light__, {2::__pmp/rndm/char/female-lb__|2::__pmp/rndm/char/braz__|1::__pmp/rndm/char/gothg-lb__}, __pmp/rndm/clth-nsfw__, __pmp/prmpt/clths/nudity/genitals__, {__pmp/actsolo/mstrbtng__|__pmp/actsolo/mstrbtng_obj__}'
         futa:
-        - __pmp/rndm/shot__, __pmp/rndm/angle__, __pmp/rndm/lctns-nsfw__, __pmp/rndm/light__, __pmp/rndm/char/futa__, __pmp/rndm/clth-nsfw__, __pmp/prmpt/clths/nudity/genitals__, __pmp/actsolo/mstrbtn_futa__
+        - '{__pmp/rndm/shot__|__pmp/rndm/lens__}, __pmp/rndm/angle__, __pmp/rndm/lctns-nsfw__, __pmp/rndm/light__, __pmp/rndm/char/futa__, __pmp/rndm/clth-nsfw__, __pmp/prmpt/clths/nudity/genitals__, __pmp/actsolo/mstrbtn_futa__'
         ref:
         - white background, __pmp/prmpt/camera/shots_ref__, {2::__pmp/rndm/char/female-lb__|2::__pmp/rndm/char/braz__|1::__pmp/rndm/char/gothg-lb__}, __pmp/rndm/clth__, __pmp/prmpt/pose/poses_ref__, looking at viewer
         ref-nsfw:
@@ -96,7 +96,7 @@ pmp:
         yuri:
         - __pmp/rndm/lctns-nsfw__, __pmp/rndm/light__, 2girls, __pmp/rndm/act/ff__ BREAK {2::__pmp/rndm/char/female-lb__|2::__pmp/rndm/char/braz__|1::__pmp/rndm/char/gothg-lb__}, __pmp/rndm/clth-nsfw__, __pmp/prmpt/clths/nudity/breasts__ BREAK {2::__pmp/rndm/char/female-lb__|2::__pmp/rndm/char/braz__|1::__pmp/rndm/char/gothg-lb__}, __pmp/rndm/clth-nsfw__, __pmp/prmpt/clths/nudity/breasts__
         futa:
-        - __pmp/rndm/lctns-nsfw__, __pmp/rndm/light__, (1futa, 1girl) __pmp/rndm/act/mf/sex__ BREAK __pmp/rndm/char/futa__, __pmp/rndm/clth-nsfw__, __pmp/prmpt/clths/nudity/genitals__ BREAK {2::__pmp/rndm/char/female-lb__|2::__pmp/rndm/char/braz__|1::__pmp/rndm/char/gothg-lb__}, __pmp/rndm/clth-nsfw__, __pmp/prmpt/clths/nudity/breasts__
+        - __pmp/rndm/lctns-nsfw__, __pmp/rndm/light__, 2girls, futa with female, __pmp/rndm/act/mf/sex__ BREAK __pmp/rndm/char/futa__, __pmp/rndm/clth-nsfw__, __pmp/prmpt/clths/nudity/genitals__ BREAK {2::__pmp/rndm/char/female-lb__|2::__pmp/rndm/char/braz__|1::__pmp/rndm/char/gothg-lb__}, __pmp/rndm/clth-nsfw__, __pmp/prmpt/clths/nudity/breasts__
       mf:
         blowjob:
         - __pmp/rndm/lctns-nsfw__, __pmp/rndm/light__, __pmp/rndm/char/male-nsfw__, {2::__pmp/rndm/char/female-lb__|2::__pmp/rndm/char/braz__|1::__pmp/rndm/char/gothg-lb__}, __pmp/rndm/clth-nsfw__, __pmp/prmpt/clths/nudity/breasts__, {__pmp/fnshng/blwjb__|__pmp/fnshng/tngjb__|__pmp/fnshng/hndjb__|__pmp/fnshng/hndjb_cmntng__|__pmp/fnshng/sidecum__|__pmp/stmltn/blwjb__|__pmp/stmltn/tngjb__|__pmp/stmltn/hndjb__}
