@@ -26,8 +26,7 @@ pmp:
       - nipple hair
       - no nipples
       - nipples
-      - nipples (visible)
-      - Exposed nipples
+      - exposed nipples
       - bursting breasts
       - glands of montgomery
       - large areolae
@@ -98,7 +97,6 @@ pmp:
       - breast slip
       - breastless clothes
       - topless
-      - topless female
       - backboob
       - cleavage
       - cleavage cutout
@@ -108,13 +106,10 @@ pmp:
       - downblouse
       - extended downblouse
       - nipples
-      - nipples (visible)
       - areola slip
       - nipple slip
-      - Exposed nipples
+      - exposed nipples
       - covering breasts
-      - bustier
-      - breastless clothes
       - nippleless clothes
       - cupless bikini
       - cupless bra
@@ -125,7 +120,7 @@ pmp:
       - top pull
       - bra lift
       - bra pull
-      - bra, no
+      - no bra
       nudty_genitals:
       - crotch cutout
       - crotchless
@@ -154,6 +149,22 @@ pmp:
       - downpants
       - upskirt
       - bottomless
+      pns:
+      - penis
+      - large penis
+      - huge penis
+      - gigantic penis
+      - girthy penis
+      - veiny penis
+      - large penis, veiny penis
+      - huge penis, veiny penis
+      - girthy penis, veiny penis
+      - curved penis
+      - large penis, curved penis
+      - dark penis
+      - erection, large penis
+      - erection, veiny penis
+      - half-erect, large penis
       nudty_legs:
       - bare legs
       - barefoot
@@ -172,8 +183,6 @@ pmp:
       - shoe pull
       - sock pull
       - cameltoe
-      rndmclth:
-      - '{__pmp/prmpt/clths/types_general__|__pmp/prmpt/clths/types_dresses__|__pmp/prmpt/clths/types_lingerie__|__pmp/prmpt/clths/types_bdsm__}'
       styles_fashion:
       - aristocratic clothes
       - casual
@@ -232,7 +241,6 @@ pmp:
       - handcuffs
       - shackles
       - chastity belt
-      - chastity cage
       - blindfold
       - gag
       - gimp mask
@@ -392,7 +400,7 @@ pmp:
       - chemise
       - corset
       - nightgown
-      - teddy
+      - lace teddy
       - fishnets
       - garter straps
       - garter belt

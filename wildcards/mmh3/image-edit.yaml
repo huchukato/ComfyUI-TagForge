@@ -1,0 +1,99 @@
+mmh3:
+  image-edit:
+    bg: replace the background of <Picture 1> with
+    keep: while keeping the subject's identity, pose, proportions and colors unchanged
+    style: redraw <Picture 1> in the style of
+    light: relight <Picture 1> with
+    shot: reframe <Picture 1> as
+    add: 'add to <Picture 1>:'
+    remove: 'remove from <Picture 1>:'
+    text: add readable text to <Picture 1> that says
+    mood: change the atmosphere of <Picture 1> to
+    time: change the time of day in <Picture 1> to
+    weather: change the weather in <Picture 1> to
+    expr: change the expression of the subject in <Picture 1> to
+    cam: re-shoot <Picture 1> from a
+    palette: recolor <Picture 1> using a palette of
+    mat: change the material of the main subject in <Picture 1> to
+    season: change the season in <Picture 1> to
+    crowd: 'add people to <Picture 1>:'
+    props: 'add props to <Picture 1>:'
+    outpaint: extend <Picture 1> beyond its borders, continuing the scene naturally
+    detail: keep the composition of <Picture 1> but render it with sharper detail, finer textures and cleaner edges
+    flatten: flatten <Picture 1> into a 2D graphic design, bold flat colors, clean shapes, no photorealistic texture
+    vintage: age <Picture 1> like a vintage photograph, faded colors, film grain, slight vignette
+    comic: redraw <Picture 1> as a comic book panel, bold ink outlines, halftone shading, dynamic contrast
+    logo: turn the main subject of <Picture 1> into a minimalist logo, single flat color, clean vector shapes
+    scene: 'place the subject of <Picture 1> into a new scene:'
+    mirror: create a mirrored version of <Picture 1>
+    cutout: isolate the main subject of <Picture 1> on a plain solid white background, clean edges
+    golden: apply golden-hour lighting to <Picture 1>, warm low sun, long soft shadows
+    noir: relight <Picture 1> in high-contrast film noir style, deep shadows, dramatic side light
+    studio: relight <Picture 1> in a clean studio setup, softbox lighting, neutral seamless background
+    neon: relight <Picture 1> with neon night lighting, colorful rim light, wet reflective surfaces
+    macro: reframe <Picture 1> as an extreme macro shot, shallow depth of field, visible surface texture
+    aerial: re-shoot <Picture 1> from a high aerial drone view, top-down perspective
+    dutch: re-shoot <Picture 1> with a dramatic dutch angle, tilted horizon, tense composition
+    bokeh: re-shoot <Picture 1> with a wide aperture, creamy bokeh background, subject razor sharp
+    tilt: re-shoot <Picture 1> with a tilt-shift miniature effect, selective focus band across the scene
+    hdr: re-render <Picture 1> with HDR photography look, expanded dynamic range, vivid yet natural colors
+    bw: convert <Picture 1> to black and white, rich tonal range, deep blacks
+    sepia: convert <Picture 1> to warm sepia tonality, aged photographic print look
+    pastel: recolor <Picture 1> in soft pastel tones, airy and gentle palette
+    cyber: recolor <Picture 1> in a cyberpunk palette, electric cyan and hot magenta neon accents
+    retro80: give <Picture 1> a retro 1980s look, synthwave gradient lighting, VHS grain
+    anime: redraw <Picture 1> in modern anime style, clean linework, cel shading, expressive eyes
+    watercolor: redraw <Picture 1> as a watercolor painting, soft bleeding edges, paper texture visible
+    oil: redraw <Picture 1> as an oil painting, visible brushstrokes, canvas texture, chiaroscuro
+    pixel: redraw <Picture 1> as pixel art, limited color palette, visible pixels, retro game aesthetic
+    claymation: re-render <Picture 1> as claymation, plasticine textures, handmade miniature set look
+    papercut: re-render <Picture 1> as a paper-cut collage, layered textured paper, craft aesthetic
+    blueprint: re-render <Picture 1> as an architectural blueprint, white linework on deep blue background
+    thermal: re-render <Picture 1> as a thermal imaging view, heat-gradient colors from cool blue to hot red
+    synthwave: give <Picture 1> a synthwave aesthetic, neon grid horizon, chrome gradients, outrun style
+    solarpunk: give <Picture 1> a solarpunk aesthetic, lush green technology, warm optimistic daylight
+    cottagecore: give <Picture 1> a cottagecore aesthetic, soft florals, rustic cozy details, pastoral warmth
+    dark-academia: give <Picture 1> a dark academia aesthetic, moody libraries, candlelight, scholarly gloom
+    y2k: give <Picture 1> a Y2K aesthetic, chrome and translucent plastics, early-2000s futurism, bubblegum accents
+    wabi-sabi: give <Picture 1> a wabi-sabi aesthetic, imperfect natural textures, muted earth tones, contemplative mood
+    brutalist: give <Picture 1> a brutalist aesthetic, raw concrete geometry, monumental shadows, monochrome palette
+    vaporwave: give <Picture 1> a vaporwave aesthetic, pastel pink and cyan, classical statues, grid floor, nostalgic glitch
+    folk: give <Picture 1> a folk-art aesthetic, hand-painted naive style, bold patterns, earthy pigments
+    ukiyo-e: redraw <Picture 1> in ukiyo-e woodblock print style, flat color areas, wave and cloud motifs, bold outlines
+    noir-comic: redraw <Picture 1> as a noir graphic novel panel, heavy shadows, ink washes, dramatic angles
+    isometric: re-render <Picture 1> in isometric 3D style, clean orthographic projection, miniature diorama feel
+    lowpoly: re-render <Picture 1> as low-poly 3D art, faceted geometry, flat shading, playful colors
+    voxel: re-render <Picture 1> as voxel art, blocky cubic forms, minecraft-like aesthetic
+    glass: re-render <Picture 1> with glassmorphism styling, frosted translucent surfaces, soft depth blur
+    neon-sign: re-render <Picture 1> as a neon sign, glowing colored tubes on dark background, light bloom
+    embroidery: re-render <Picture 1> as embroidery, threaded cross-stitch texture on fabric, cozy handmade look
+    stained-glass: re-render <Picture 1> as a stained-glass window, luminous colored glass panels, lead came lines, backlit glow
+    woodcut: redraw <Picture 1> as a woodcut print, bold carved lines, high contrast black and white
+    linocut: redraw <Picture 1> as a linocut print, carved texture, limited ink colors, graphic poster style
+    riso: redraw <Picture 1> in risograph print style, two-color palette, visible halftone grain, misregistered ink
+    screenprint: redraw <Picture 1> as a screen-printed poster, flat ink layers, slight texture, bold shapes
+    engraving: redraw <Picture 1> as a copperplate engraving, fine crosshatched lines, antique illustration style
+    manga: redraw <Picture 1> in manga style, dynamic speed lines, screentone shading, expressive ink work
+    chibi: redraw <Picture 1> in chibi style, oversized head, tiny body, cute simplified features
+    plush: re-render <Picture 1> as a plush toy, soft fabric texture, stitched seams, cute collectible aesthetic
+    funko: re-render <Picture 1> as a stylized vinyl figure, smooth matte plastic, big head, minimalist features
+    bobblehead: re-render <Picture 1> as a bobblehead figurine, oversized springy head, glossy paint
+    lego: re-render <Picture 1> built from LEGO bricks, studded plastic bricks, playful toy photography look
+    origami: re-render <Picture 1> as origami, folded paper forms, crisp creases, white and colored paper
+    balloon: re-render <Picture 1> as balloon animals and twisted balloon sculptures, shiny latex, party atmosphere
+    ice: re-render <Picture 1> sculpted from ice, frozen translucent blocks, cold blue glow, frost details
+    chocolate: re-render <Picture 1> sculpted from chocolate, glossy cocoa surfaces, dessert styling
+    cheese: re-render <Picture 1> sculpted from cheese, yellow waxy texture, holes and rind details
+    bread: re-render <Picture 1> sculpted from bread dough, baked golden crust, rustic bakery look
+    stone: re-render <Picture 1> sculpted from carved stone, chisel marks, monumental museum statue look
+    bronze: re-render <Picture 1> as a bronze sculpture, patinated metal, museum pedestal lighting
+    porcelain: re-render <Picture 1> as a porcelain figurine, glossy white ceramic, delicate painted details
+    terracotta: re-render <Picture 1> as a terracotta sculpture, warm reddish clay, matte earthen texture
+    glass-sculpture: re-render <Picture 1> as a glass sculpture, transparent faceted forms, light refraction, gallery lighting
+    neon-pipe: re-render <Picture 1> as a neon tube sculpture, glowing bent glass, dark gallery background
+    led: re-render <Picture 1> with LED light art, pixel-grid glow, dark room, vibrant light trails
+    hologram: re-render <Picture 1> as a hologram projection, translucent cyan glow, scanlines, dark background
+    turnaround: "Full turnaround model sheet of the character in <Picture 1>. Display four distinct full-body and bust views lined up against a neutral light-gray background: (1) full-body front view in neutral A-pose, (2) full-body 90-degree side profile, (3) full-body back view, and (4) close-up headshot/portrait with a neutral expression. Maintain 100% fidelity to the character's facial structure, bone proportions, skin tone, hair color/texture, and costume details from <Picture 1>. Clean studio lighting, high consistency, concept art turnaround."
+    samechar: "the same character shown in <Picture 1> — identical face, facial structure, hairstyle, outfit, colors and proportions"
+    keepid: "keep the character's identity exactly identical to <Picture 1>: same face, hairstyle, outfit and proportions, apply only the described change"
+    duo: "the character from <Picture 1> and the character from <Picture 2> together in the same scene, each keeping their own exact identity, outfit and proportions"

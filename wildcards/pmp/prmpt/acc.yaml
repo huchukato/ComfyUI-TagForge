@@ -2,6 +2,8 @@ pmp:
   prmpt:
     acc:
       piercngs:
+      - '{__pmp/prmpt/acc/piercngs_visible__|__pmp/prmpt/acc/piercngs_hidden__|__pmp/prmpt/acc/piercngs_misc__}'
+      piercngs_visible:
       - ear piercing
       - industrial piercing
       - ear chain
@@ -11,16 +13,17 @@ pmp:
       - eyelid piercing
       - lip piercing
       - labret piercing
-      - neck piercing
       - nose piercing
       - bridge piercing
       - tongue piercing
       - mouth piercing
+      - neck piercing
+      - collarbone piercing
+      - navel piercing
+      piercngs_hidden:
       - areola piercing
       - back piercing
       - corset piercing
-      - collarbone piercing
-      - navel piercing
       - nipple piercing
       - nipple bar
       - nipple chain
@@ -32,15 +35,7 @@ pmp:
       - clitoris ring
       - labia piercing
       - fourchette piercing
-      - penis piercing
-      - ampallang
-      - dydoe
-      - foreskin piercing
-      - frenulum piercing
-      - lorum piercing
-      - prince Albert
-      - guiche piercing
-      - scrotum piercing
+      piercngs_misc:
       - captive bead ring
       - linked piercing
       - plug (piercing)
@@ -85,3 +80,7 @@ pmp:
       - pubic tattoo
       - leg tattoo
       - full-body tattoo
+      tattoof:
+      - __pmp/prmpt/acc/tattoo__, __pmp/prmpt/acc/tattoo_p__
+      pierctat:
+      - __pmp/prmpt/acc/piercngs__, __pmp/prmpt/acc/tattoof__

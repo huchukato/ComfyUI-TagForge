@@ -4,104 +4,169 @@ pmp:
       exprssn:
       - afraid
       - amused
-      - anger
       - angry
+      - anger vein
+      - annoyed
       - anxious
       - ashamed
-      - bad
       - bashful
       - bored
-      - cold
       - confident
       - confused
       - contempt
       - crazy
       - curious
       - depressed
+      - despair
       - determined
-      - disgust
+      - disappointed
+      - disdain
       - disgusted
-      - ecstatic
+      - distressed
+      - doyagao
+      - drunk
+      - ecstasy
       - embarrassed
-      - enraged
       - envious
+      - exhausted
       - excited
-      - fear
+      - expressionless
+      - facepalm
       - flustered
       - frightened
-      - frown
       - frustrated
-      - furled brow
+      - furrowed brow
       - grimace
       - guilty
-      - happiness
       - happy
-      - hopeful
-      - hot
-      - hungry
-      - hurt
+      - horrified
       - indifferent
-      - interested
       - jealous
       - joyful
+      - kubrick stare
       - lonely
-      - loving
       - miserable
       - nervous
-      - neutral
-      - optimistic
-      - pained
+      - nosebleed
+      - one eye closed
+      - panicking
       - proud
       - puzzled
+      - rape face
       - regretful
       - relieved
       - sad
-      - sadness
       - scared
+      - screaming
       - shocked
       - shy
-      - sick
       - skeptical
       - sleepy
-      - smile
       - smug
-      - sorry
+      - sobbing
       - stubborn
-      - surprise
       - surprised
       - suspicious
-      - thirsty
       - thoughtful
       - tired
-      - withdrawn
+      - traumatized
+      - troll face
+      - turn pale
       - worried
+      mouth:
       - open mouth
       - closed mouth
       - parted lips
+      - round mouth
       - smirk
       - grin
+      - evil grin
       - pouting
-      - wide eyes
-      - narrowed eyes
-      - closed eyes
-      - rolling eyes
-      - crossed eyes
+      - pout
+      - puffy cheeks
+      - puckered lips
+      - wavy mouth
+      - tongue out
+      - licking lips
+      - biting own lip
+      - clenched teeth
+      - teeth
+      - fangs
+      - open smile
+      - light smile
+      - sad smile
+      - evil smile
+      - crazy smile
+      - forced smile
+      - seductive smile
+      - fingersmile
+      - glasgow smile
+      - stifled laugh
+      - laughing
+      - giggling
+      - yawning
+      blush-sub:
+      - blush
+      - blush stickers
+      - embarrassed
+      - full-face blush
+      - nose blush
+      gaze:
+      - looking at viewer
       - looking up
       - looking down
       - looking away
-      - raised eyebrows
-      - knitted eyebrows
+      - looking back
+      - sideways glance
+      - upturned eyes
+      - closed eyes
+      - rolling eyes
+      - crossed eyes
+      - wide eyes
+      - narrowed eyes
+      facefeat:
+      - freckles
+      - mole
+      - mole under eye
+      - mole under mouth
+      - dimples
+      - scar
+      - facial mark
+      - big nose
+      - long nose
+      - thick lips
+      makeup:
+      - makeup
+      - lipstick
+      - lip gloss
+      - eyeshadow
+      - mascara
+      - eyeliner
+      - fake eyelashes
+      - blush makeup
+      - foundation
+      - heavy makeup
+      facialhair:
+      - facial hair
+      - beard
+      - mustache
+      - stubble
+      - goatee
+      skinflush:
+      - blush
       - blushing
-      - pale
       - flushed
-      - yawning
-      - laughing
-      - giggling
+      - pale skin
+      - sweaty
       nsfw_exprssns:
       - cheek bulge
       - throat bulge
       - ahegao
-      - super masara ahegao
+      - ohogao
+      - afterglow
+      - aroused
+      - fucked silly
+      - naughty face
       - open mouth
       - crazy smile
       - screaming
@@ -120,11 +185,16 @@ pmp:
       - narrowed eyes
       - looking pleasured
       - moaning
-      - grunting
       - orgasm face
       - panting
       - pouting
-      - closed frown
+      mouth_nsfw:
+      - ass-to-mouth
+      - condom in mouth
+      - cum in mouth
+      - oral invitation
+      - pussy juice in mouth
+      - unzipping with mouth
       sexual_emotions:
       - torogao
       - ahegao
@@ -134,12 +204,10 @@ pmp:
       - biting own lip
       - tongue out
       - open mouth
-      - surprised look
       - aroused
       - in heat
       - fucked silly
       - mind break
-      - drunk with pleasure
       - moaning
       - screaming
       - crying
@@ -148,7 +216,6 @@ pmp:
       - gasping
       - sweat
       - blush
-      - spit
       - drool
       - saliva
       - motion lines
@@ -157,8 +224,4 @@ pmp:
       - slapping sounds
       - female orgasm
       - multiple orgasms
-      - intense pleasure
       - overwhelmed
-      - lost in pleasure
-      - ecstatic
-      - sublime

@@ -127,8 +127,6 @@ pmp:
       - shack
       - hut
       - stilt house
-      rndmlctns:
-      - '{__indoor__|__outdoor__|__special__}'
       special:
       - city
       - floating city

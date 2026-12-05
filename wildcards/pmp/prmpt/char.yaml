@@ -5282,7 +5282,8 @@ pmp:
       - 1girl, catwoman, dc comics, black hair, blue eyes
       - 1girl, jinx \(league of legends\), blue hair, pink eyes
       - 1girl, tifa lockhart, final fantasy vii, black hair, red eyes
-      - 1girl, lara croft, brown eyes, long brown hair stylized in a single braid
+      - 1girl, lara croft, tomb raider, brown hair, long hair, ponytail, parted bangs, brown eyes, blue tank top, brown shorts, thigh strap, boots
+      - 1girl, lara croft \(tomb raider 2013\), tomb raider, brown hair, ponytail, brown eyes, grey tank top, brown pants, boots
       - 1girl, bremerton \(azur lane\), azur lane, pink hair, blue eyes
       - 1girl, lum \(urusei yatsura\), urusei yatsura, green hair, amber eyes, horns, tiger print bikini
       - 1girl, motoko kusanagi, ghost in the shell, black hair, purple eyes
@@ -5590,10 +5591,6 @@ pmp:
       - 1boy, superman, dc comics, black hair, blue eyes
       - 1boy, the flash, dc comics, blue eyes, brown hair
       - 1boy, tim drake, dc comics, black hair, blue eyes
-      rndmchar:
-      - 1girl, __pmp/prmpt/hair/haircolor__, __pmp/prmpt/hair/hairLength__, __pmp/prmpt/hair/hairstyles__, __pmp/prmpt/hair/hairTexture__, {blue|green|brown|black|purple|red|pink|aqua|grey|hazel|amber} eyes, {slim|athletic|curvy|petite|average} body, {small|medium|large|huge} breasts, {tall|average height|short}
-      rndmcharlb:
-      - 1girl, __pmp/prmpt/hair/haircolor__, __pmp/prmpt/hair/hairLength__, __pmp/prmpt/hair/hairstyles__, __pmp/prmpt/hair/hairTexture__, {blue|green|brown|black|purple|red|pink|aqua|grey|hazel|amber} eyes, {slim|athletic|curvy|petite|average} body, large breasts, {tall|average height|short}
       western-f-char:
       - 1girl, ahsoka tano, star wars, blue eyes, tentacle hair
       - 1girl, asami sato, avatar legends, black hair, green eyes

@@ -1,0 +1,69 @@
+pmp:
+  prmpt:
+    camera:
+      shots:
+      - portrait
+      - upper body
+      - lower body
+      - cowboy shot
+      - feet out of frame
+      - full body
+      - wide shot
+      - very wide shot
+      - close-up
+      - cut-in
+      - profile
+      vwngl:
+      - dutch angle
+      - from above
+      - from behind
+      - from below
+      - from side
+      - high up
+      - sideways
+      - straight-on
+      - three quarter view
+      cropped:
+      - split crop
+      - cropped legs
+      - cropped torso
+      - cropped arms
+      - cropped shoulders
+      - cropped head
+      - profile
+      - group profile
+      dpth:
+      - atmospheric perspective
+      - fisheye
+      - panorama
+      - perspective
+      - vanishing point
+      - depth of field
+      fcs:
+      - animal focus
+      - armpit focus
+      - ass focus
+      - back focus
+      - book focus
+      - breast focus
+      - cloud focus
+      - eye focus
+      - food focus
+      - foot focus
+      - hand focus
+      - hip focus
+      - male focus
+      - monster focus
+      - navel focus
+      - object focus
+      - other focus
+      - plant focus
+      - pectoral focus
+      - penis focus
+      - solo focus
+      - vehicle focus
+      - text focus
+      - thigh focus
+      - weapon focus
+      - vehicle focus
+      - wind chime focus

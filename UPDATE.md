@@ -2,6 +2,10 @@
 
 All notable changes to ComfyUI-TagForge will be documented in this file.
 
+## [2.4.0] - 2026-12-05
+
+- Bundled wildcard library fully resynced from Garage: new `pmp/rndm` hub exposes `__pmp/rndm/*` recipe wildcards (char families incl. futa/male-nsfw, 7 act pools, 12 ready-made scenes), new `pmp/blwjobclean` non-cum mirror set, `ltx/` (camera, music, style, nsfw, vfx) and `qwen21/edit` folders bundled, `prmpt/imgcmp` split into `camera` + `artstyle`, new `prmpt/eyes` list, dropped `prmpt/styles`. Offline fallback wildcard list updated to the full 33-file set.
+
 ## [2.3.2] - 2026-10-09
 
 - Fixed settings panel on newer ComfyUI frontends: the redesigned settings dialog builds its tree from the full `category` path, so a single-element `["TagForge"]` collapsed every setting into one leaf and only "Enable" survived under "Other". Settings now declare `["TagForge", <subgroup>, <name>]` and appear as a proper "TagForge" section with General / Tag Files / Completion / Sources groups.
