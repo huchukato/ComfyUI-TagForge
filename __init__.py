@@ -18,42 +18,6 @@ WEB_DIRECTORY = "./web"
 # Garage is the source of truth for the bundled pmp wildcards — sync them on
 # every ComfyUI start so prompt updates ship without waiting for a node release.
 _GARAGE_WILDCARDS_URL = "https://github.com/huchukato/ComfyUI-Garage/raw/master/wildcards"
-_GARAGE_WILDCARDS = (
-    "ltx/camera.yaml",
-    "ltx/music.yaml",
-    "ltx/nsfw.yaml",
-    "ltx/style.yaml",
-    "ltx/vfx.yaml",
-    "mmh3/camera.yaml",
-    "mmh3/image-edit.yaml",
-    "mmh3/music.yaml",
-    "mmh3/nsfw.yaml",
-    "mmh3/style.yaml",
-    "mmh3/vfx.yaml",
-    "pmp/act.yaml",
-    "pmp/actff.yaml",
-    "pmp/actffm.yaml",
-    "pmp/actmmf.yaml",
-    "pmp/actsolo.yaml",
-    "pmp/finishing.yaml",
-    "pmp/prmpt/acc.yaml",
-    "pmp/prmpt/artstyle.yaml",
-    "pmp/prmpt/body.yaml",
-    "pmp/prmpt/camera.yaml",
-    "pmp/prmpt/char.yaml",
-    "pmp/prmpt/clths.yaml",
-    "pmp/prmpt/dynmc.yaml",
-    "pmp/prmpt/exprss.yaml",
-    "pmp/prmpt/eyes.yaml",
-    "pmp/prmpt/hair.yaml",
-    "pmp/prmpt/lctns.yaml",
-    "pmp/prmpt/lens.yaml",
-    "pmp/prmpt/light.yaml",
-    "pmp/prmpt/pose.yaml",
-    "pmp/rndm.yaml",
-    "pmp/stimulation.yaml",
-    "qwen21/edit.yaml",
-)
 
 
 _GARAGE_TREE_URL = "https://api.github.com/repos/huchukato/ComfyUI-Garage/git/trees/master?recursive=1"
@@ -62,7 +26,7 @@ _WILDCARD_EXTS = {".yaml", ".yml", ".txt"}
 
 def _garage_wildcard_list():
     """List every wildcard file under wildcards/ in the Garage repo.
-    Falls back to the bundled list if the GitHub API is unreachable."""
+    Returns None if the GitHub API is unreachable — local files stay as-is."""
     try:
         req = urllib.request.Request(
             _GARAGE_TREE_URL, headers={"User-Agent": "ComfyUI-TagForge"})
@@ -77,14 +41,17 @@ def _garage_wildcard_list():
         if paths:
             return paths
     except Exception as exc:
-        print(f"[TagForge] Garage wildcard listing failed, using bundled list: {exc}")
-    return list(_GARAGE_WILDCARDS)
+        print(f"[TagForge] Garage wildcard listing failed: {exc}")
+    return None
 
 
 def _sync_garage_wildcards():
     root = pathlib.Path(__file__).resolve().parent / "wildcards"
     manifest = root / ".garage-manifest"
     upstream = _garage_wildcard_list()
+    if upstream is None:
+        print("[TagForge] wildcard sync skipped: could not list Garage wildcards")
+        return
     updated = False
     try:
         prev = set(manifest.read_text().splitlines()) if manifest.exists() else set()

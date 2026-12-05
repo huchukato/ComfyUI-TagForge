@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.5.2 — 2026-12-05
+- Removed the hardcoded wildcard fallback list: when the Garage tree API is unreachable the node keeps local wildcards as-is instead of fetching a stale bundled list. Wildcard-only changes on Garage never need a node release again
+
 ## 2.5.1 — 2026-12-05
 - Bundled wildcards resynced from Garage: per-act expression slots, `eyexprss` pool (char blocks now physical-only), `light` day/night/dusk weights, `ftjb` reframed, `ff/futa` scene fix (`2girls, futa with female`), solo-scene `shot`/`lens` 50/50, `exprss` merged into `nsfw` + new `sfx`, `mth` split into stmltn/fnshng, western char lists purged of minors
 - Fallback wildcard list in `__init__.py` updated to current file set (stimulation/finishing/body replace blwjob*)
