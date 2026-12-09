@@ -1,6 +1,6 @@
 import { app } from "../../scripts/app.js";
 import { ComfyWidgets } from "../../scripts/widgets.js";
-import { findTextareaFromWidget } from "./utils.js";
+import { findTextareaFromWidget, api_post } from "./utils.js";
 import { settings } from "./settings.js";
 import { TagCompleter } from "./completer/tag_completer.js";
 import {
@@ -94,6 +94,14 @@ const extension = {
     // セットアップ
     // ------------------------------------------
     setup: async function(app) {
+        // ComfyUI fires onChange only for settings it stores, so the
+        // backend never learns a never-touched default — sync it here.
+        try {
+            const wildcardsOn = app.ui.settings.getSettingValue(settings.wildcards.id);
+            await api_post("load_wildcards", { value: wildcardsOn });
+        } catch (error) {
+            console.warn("[TagComplete] Failed to sync wildcards setting:", error);
+        }
     },
 
     // ------------------------------------------

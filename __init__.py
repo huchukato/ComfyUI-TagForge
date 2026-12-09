@@ -99,6 +99,9 @@ def _sync_garage_wildcards():
     if updated:
         try:
             wildcard_processor.WildcardLoader.refresh()
+            from .py.tagdata_manager import TagDataManager
+            if TagDataManager.enable and TagDataManager.enable_wildcards:
+                TagDataManager.load_wildcards(refresh_loader=False)
         except Exception:
             pass
 

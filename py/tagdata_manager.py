@@ -555,6 +555,7 @@ class TagDataManager:
             cls.load_translate()
             cls.load_embeddings()
             cls.load_loras()
+            cls.load_wildcards()
         else:
             # false場合、データベースを閉じてメモリ解放
             cls.close()
