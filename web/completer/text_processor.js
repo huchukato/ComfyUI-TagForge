@@ -22,7 +22,9 @@ export class TextProcessor {
         const rawTerm = match[0].replace(/^\s+/, "");
         if (!rawTerm) return null;
 
-        return rawTerm;
+        // Prose before an unclosed __wildcard__ ("@2B __mmh3") is not part of the term.
+        const parts = rawTerm.split("__");
+        return parts.length % 2 === 0 ? "__" + parts[parts.length - 1] : rawTerm;
     }
 
 
