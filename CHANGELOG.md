@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.5.3 — 2026-12-09
+- Fixed `__wildcard__` autocomplete showing no wildcards: the wildcards search table could stay empty — the setting's onChange never fires for a never-touched default (now synced to the backend on page setup), the Garage sync repopulated files without reloading the table (now reloads when wildcards are enabled), and the Enable toggle rebuilt the DB without wildcards (now included)
+- Fixed `__` term extraction in prose: `@2B __mmh3` joined the preceding text into the search term so nothing matched — an unclosed `__` now starts the term
+
 ## 2.5.2 — 2026-12-05
 - Removed the hardcoded wildcard fallback list: when the Garage tree API is unreachable the node keeps local wildcards as-is instead of fetching a stale bundled list. Wildcard-only changes on Garage never need a node release again
 
