@@ -176,35 +176,30 @@ If you're installing manually or want to use wildcards with Impact Pack, you may
 **Note:** The extension automatically detects wildcards from multiple sources, but manual copying ensures maximum compatibility with Impact Pack and other extensions.
 
 ## Settings
-![settings](https://files.catbox.moe/0ai9mj.png)
 
 - `Enable`
   - Enable the feature
-- `Main Tags file`
+- `Choose Main File`
   - Main tags CSV file
   - Targets **all CSV files except those starting with 'extra'** in the tags folder
-- `Extra Tags file`
+- `Choose Extra File`
   - Additional tags CSV file
   - Targets **only CSV files starting with 'extra'** in the tags folder
-- `Translate file`
+- `Choose Translate File`
   - Set a translation file
 - `Delimiter`
   - Tag separator character
   - Choose from comma (,), period (.), or none
-- `Add 'Space' after separator`
+- `Add 'Space' after delimiter`
   - Add a space after the separator
-- `Insert Tag on Tab key`
-  - Insert tag with Tab key
-- `Insert Tag on Enter key`
-  - Insert tag with Enter key
 - `Max Suggestions to Display`
   - Number of tag suggestions to display
   - 0 displays all ~~but becomes heavy (extremely heavy)~~
-- `Add Wiki Link Button`
+- `Add 🔍 Link button`
   - Add wiki (danbooru / e621) link button to the left of tag suggestions
-- `Replace '_' to 'Space'`
+- `Replace '_' with 'Space'`
   - Replace underscores in tags with spaces
-- `Completion delay(ms)`
+- `Completion Delay (ms)`
   - Time before displaying tag suggestions after input
 - `Enable Embeddings`
   - Include Embedding files in suggestions
@@ -215,6 +210,8 @@ If you're installing manually or want to use wildcards with Impact Pack, you may
 - `Restrict Alias`
   - When ON, Aliases (like 1girls => 1girl) are only displayed on exact match
   - For example, the alias "1girls => 1girl" will only be displayed when you type up to "1girls"
+
+Both **Tab** and **Enter** insert the selected suggestion (Ctrl+Enter skips the completer).
 
 ## Category Filter
 ![filter](https://files.catbox.moe/bir330.png)

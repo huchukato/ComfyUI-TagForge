@@ -164,35 +164,30 @@ Se stai installando manualmente o vuoi usare le wildcards con Impact Pack, potre
 **Nota:** L'estensione rileva automaticamente le wildcards da più fonti, ma la copia manuale assicura la massima compatibilità con Impact Pack e altre estensioni.
 
 ## Impostazioni
-![settings](https://files.catbox.moe/0ai9mj.png)
 
 - `Enable`
   - Abilita la funzionalità
-- `Main Tags file`
+- `Choose Main File`
   - File CSV dei tag principali
   - Include **tutti i file CSV eccetto quelli che iniziano con 'extra'** nella cartella tags
-- `Extra Tags file`
+- `Choose Extra File`
   - File CSV dei tag aggiuntivi
   - Include **solo i file CSV che iniziano con 'extra'** nella cartella tags
-- `Translate file`
+- `Choose Translate File`
   - Imposta un file di traduzione
 - `Delimiter`
   - Carattere separatore dei tag
   - Scegli tra virgola (,), punto (.), o nessuno
-- `Add 'Space' after separator`
+- `Add 'Space' after delimiter`
   - Aggiungi uno spazio dopo il separatore
-- `Insert Tag on Tab key`
-  - Inserisci il tag con il tasto Tab
-- `Insert Tag on Enter key`
-  - Inserisci il tag con il tasto Enter
 - `Max Suggestions to Display`
   - Numero di suggerimenti di tag da visualizzare
   - 0 mostra tutti ~~ma diventa lento (estremamente lento)~~
-- `Add Wiki Link Button`
+- `Add 🔍 Link button`
   - Aggiungi il pulsante link wiki (danbooru / e621) a sinistra dei suggerimenti dei tag
-- `Replace '_' to 'Space'`
+- `Replace '_' with 'Space'`
   - Sostituisci gli underscore nei tag con spazi
-- `Completion delay(ms)`
+- `Completion Delay (ms)`
   - Tempo prima di visualizzare i suggerimenti dei tag dopo l'input
 - `Enable Embeddings`
   - Includi i file Embedding nei suggerimenti
@@ -203,6 +198,8 @@ Se stai installando manualmente o vuoi usare le wildcards con Impact Pack, potre
 - `Restrict Alias`
   - Quando attivo, gli Alias (come 1girls => 1girl) vengono visualizzati solo in caso di corrispondenza esatta
   - Per esempio, l'alias "1girls => 1girl" verrà visualizzato solo quando digiti fino a "1girls"
+
+Sia **Tab** che **Enter** inseriscono il suggerimento selezionato (Ctrl+Enter salta il completer).
 
 ## Filtro Categoria
 ![filter](https://files.catbox.moe/bir330.png)
