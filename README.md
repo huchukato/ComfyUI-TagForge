@@ -118,9 +118,9 @@ The WildcardProcessor node seamlessly integrates with your existing ComfyUI work
 
 ---
 
-## ✨ New in v2.0.0 - Wildcard Sub-Selection
+## ✨ Wildcard Sub-Selection
 
-This version introduces **a1111-sd-webui-tagcomplete style wildcard sub-selection**, making wildcard usage more intuitive and powerful:
+**a1111-sd-webui-tagcomplete style wildcard sub-selection** makes wildcard usage more intuitive and powerful:
 
 ### 🎯 Wildcard Workflow
 1. **Type `__`** to see available wildcards
