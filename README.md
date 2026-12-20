@@ -10,14 +10,14 @@
 [![Stars](https://img.shields.io/github/stars/huchukato/ComfyUI-TagForge?style=for-the-badge&logo=github)](https://github.com/huchukato/ComfyUI-TagForge)
 [![Issues](https://img.shields.io/github/issues/huchukato/ComfyUI-TagForge?style=for-the-badge&logo=github)](https://github.com/huchukato/ComfyUI-TagForge/issues)
 
-[<img src="https://img.shields.io/badge/lang-English-red.svg?style=plastic" height="25" />](README.md)
-[<img src="https://img.shields.io/badge/lang-Italiano-blue.svg?style=plastic" height="25" />](README.it.md)
+[![lang-English](https://img.shields.io/badge/lang-English-red?style=for-the-badge)](README.md)
+[![lang-Italiano](https://img.shields.io/badge/lang-Italiano-blue?style=for-the-badge)](README.it.md)
 
 [![Discord](https://img.shields.io/discord/1578889783093231737?style=for-the-badge&logo=discord&logoColor=white&label=Discord&color=5865F2)](https://discord.gg/kFJ26Hvazm) <a href="https://ko-fi.com/S6S21U9QDE"><img src="https://ko-fi.com/img/githubbutton_sm.svg" height="28" alt="ko-fi"></a>
 
-[demo](https://github.com/user-attachments/assets/d55e4159-a524-4b05-b8d2-3c62ad6b207f)
+https://github.com/user-attachments/assets/d55e4159-a524-4b05-b8d2-3c62ad6b207f
 
-*🎬 **Watch the demo**: See wildcard sub-selection and tag completion in action!*
+*🎬 **Watch the demo**: wildcard sub-selection and tag completion in action.*
 
 ## 🎯 About
 
