@@ -1,4 +1,4 @@
-# ComfyUI-TagComplete
+# ComfyUI-TagForge
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/huchukato/ComfyUI-TagForge/main/banner.png" alt="ComfyUI-TagForge Banner" width="100%" />
@@ -13,7 +13,7 @@
 
 ## 🎯 About
 
-**ComfyUI-TagComplete** è un'estensione avanzata che porta il completamento tag professionale e la selezione opzioni wildcard a ComfyUI, ispirata dal rinomato a1111-sd-webui-tagcomplete. Progettata per artisti AI e ingegneri di prompt che richiedono precisione ed efficienza nel loro workflow.
+**ComfyUI-TagForge** è un'estensione avanzata che porta il completamento tag professionale e la selezione opzioni wildcard a ComfyUI, ispirata dal rinomato a1111-sd-webui-tagcomplete. Progettata per artisti AI e ingegneri di prompt che richiedono precisione ed efficienza nel loro workflow.
 
 ### 🚀 Cosa Rende Speciale
 
@@ -38,7 +38,7 @@ La caratteristica di spicco è il **sistema di selezione opzioni wildcard** - di
 
 ## ⚙️ Nodo Wildcard Processor
 
-**ComfyUI-TagComplete** ora include un potente nodo **WildcardProcessor** che porta capacità avanzate di processing dei prompt direttamente nei tuoi workflow ComfyUI, eliminando la necessità di installare tutto l'Impact Pack solo per il processing delle wildcard.
+**ComfyUI-TagForge** include un potente nodo **WildcardProcessor** che porta capacità avanzate di processing dei prompt direttamente nei tuoi workflow ComfyUI, eliminando la necessità di installare tutto l'Impact Pack solo per il processing delle wildcard.
 
 ### 🎯 Caratteristiche
 
@@ -87,11 +87,17 @@ Output: mela, arancia frutti
 ### 🔧 Input del Nodo
 
 - **text** (STRING, obbligatorio): Il testo del prompt contenente wildcard e opzioni dinamiche
-- **seed** (INT, opzionale): Seed per la randomizzazione (0 = seed casuale)
+- **seed** (INT, opzionale): Seed per la randomizzazione (0 = casuale)
+- **populated_text** (STRING, opzionale): Mostra il risultato espanso in modalità populate; testo sorgente editabile in fixed/reproduce
+- **mode** (opzionale): `populate` espande `text` a ogni queue · `fixed` usa `populated_text` così com'è · `reproduce` usa `populated_text` una volta, poi torna a populate
+- **deduplicate** (BOOLEAN, opzionale): Riduce la probabilità delle opzioni già usate in questa sessione
+- **downvote_factor** (FLOAT, opzionale): Moltiplicatore di probabilità applicato per ogni uso precedente
+- **base_model** (opzionale): Preset qualità — `None`, `Pony` o `Illustrious` — imposta il prefisso positivo e il negative prompt
 
 ### 📤 Output del Nodo
 
 - **processed_text** (STRING): Il prompt completamente elaborato con tutti i wildcard risolti
+- **negative** (STRING): Il negative prompt del preset `base_model` selezionato
 
 ### 🚀 Integrazione Workflow
 
@@ -104,15 +110,7 @@ Il nodo WildcardProcessor si integra perfettamente nei tuoi workflow ComfyUI esi
 
 ---
 
-## ✨ Novità nella v2.1.1 - Fix Wildcard Processor Completo
-
-Questa versione risolve tutti i problemi con il **Wildcard Processor** e ripristina la piena compatibilità con l'Impact Pack:
-
-### 🔧 Fix Critici
-- **Nested wildcard processing**: Risolto il processing delle wildcard annidate come `__pmp/prmpt/lctns/rndmlctns__`
-- **Dynamic prompts**: Corretta elaborazione dei dynamic prompts `{__indoor__|__outdoor__|__special__}`
-- **Impact Pack compatibility**: Implementata la logica di processing dell'Impact Pack originale
-- **Pattern matching**: Aggiunto depth-agnostic pattern matching per trovare wildcard a qualsiasi profondità
+## ✨ Wildcard Sub-Selection
 
 ### 🎯 Flusso di Lavoro Wildcard
 1. **Digita `__`** per vedere le wildcard disponibili
@@ -136,6 +134,8 @@ Questa versione risolve tutti i problemi con il **Wildcard Processor** e riprist
 5. Wildcard Impact-Pack
 6. Percorsi personalizzati Impact-Pack.ini
 
+Sono supportati sia file `.txt` che `.yaml` (le chiavi YAML annidate diventano `percorso/della/foglia`). I set bundled (`pmp/`, `mmh3/`, `ltx/`, `qwen21/`) si sincronizzano da [ComfyUI-Garage](https://github.com/huchukato/ComfyUI-Garage) a ogni avvio di ComfyUI — aggiunte, modifiche ed eliminazioni si propagano automaticamente.
+
 Questa estensione è basata su [ComfyUI-Custom-Scripts](https://github.com/pythongosssss/ComfyUI-Custom-Scripts).
 
 I seguenti file nella cartella tags sono basati o ispirati da [a1111-sd-webui-tagcomplete](https://github.com/DominikDoom/a1111-sd-webui-tagcomplete):
@@ -149,7 +149,7 @@ Inoltre, questa estensione include la **funzionalità di selezione opzioni wildc
 ## Installazione
 ```
 cd ComfyUI/custom_nodes
-git clone https://github.com/huchukato/comfy-tagcomplete.git
+git clone https://github.com/huchukato/ComfyUI-TagForge.git
 ```
 ### 📁 Setup Manuale Wildcard (Opzionale)
 
@@ -157,7 +157,7 @@ Se stai installando manualmente o vuoi usare le wildcards con Impact Pack, potre
 
 1. **Copia wildcards in Impact Pack:**
    ```bash
-   cp -r /path/to/comfy-tagcomplete/wildcards /path/to/ComfyUI/custom_nodes/comfyui-impact-pack/wildcards/
+   cp -r /path/to/ComfyUI-TagForge/wildcards /path/to/ComfyUI/custom_nodes/comfyui-impact-pack/wildcards/
    ````
 2. **Riavvia ComfyUI per caricare le nuove wildcards**
 
@@ -174,7 +174,7 @@ Se stai installando manualmente o vuoi usare le wildcards con Impact Pack, potre
 - `Extra Tags file`
   - File CSV dei tag aggiuntivi
   - Include **solo i file CSV che iniziano con 'extra'** nella cartella tags
-- `Translate file` ⭐new
+- `Translate file`
   - Imposta un file di traduzione
 - `Delimiter`
   - Carattere separatore dei tag
@@ -198,7 +198,7 @@ Se stai installando manualmente o vuoi usare le wildcards con Impact Pack, potre
   - Includi i file Embedding nei suggerimenti
 - `Enable LoRAs`
   - Includi i file LoRA nei suggerimenti
-- `Enable Wildcards` ⭐new
+- `Enable Wildcards`
   - Includi le wildcard nei suggerimenti
 - `Restrict Alias`
   - Quando attivo, gli Alias (come 1girls => 1girl) vengono visualizzati solo in caso di corrispondenza esatta

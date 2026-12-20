@@ -1,4 +1,4 @@
-# ComfyUI-TagComplete
+# ComfyUI-TagForge
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/huchukato/ComfyUI-TagForge/main/banner.png" alt="ComfyUI-TagForge Banner" width="100%" />
@@ -6,14 +6,13 @@
 
 [![ComfyUI](https://img.shields.io/badge/ComfyUI-Extension-blue?logo=comfyui&style=for-the-badge)](https://github.com/comfyanonymous/ComfyUI)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-2.1.1-orange?style=for-the-badge)](https://github.com/huchukato/comfy-tagcomplete/releases)
-[![Stars](https://img.shields.io/github/stars/huchukato/comfy-tagcomplete?style=for-the-badge&logo=github)](https://github.com/huchukato/comfy-tagcomplete)
-[![Issues](https://img.shields.io/github/issues/huchukato/comfy-tagcomplete?style=for-the-badge&logo=github)](https://github.com/huchukato/comfy-tagcomplete/issues)
+[![Version](https://img.shields.io/github/v/release/huchukato/ComfyUI-TagForge?style=for-the-badge)](https://github.com/huchukato/ComfyUI-TagForge/releases)
+[![Stars](https://img.shields.io/github/stars/huchukato/ComfyUI-TagForge?style=for-the-badge&logo=github)](https://github.com/huchukato/ComfyUI-TagForge)
+[![Issues](https://img.shields.io/github/issues/huchukato/ComfyUI-TagForge?style=for-the-badge&logo=github)](https://github.com/huchukato/ComfyUI-TagForge/issues)
 
 [<img src="https://img.shields.io/badge/lang-English-red.svg?style=plastic" height="25" />](README.md)
 [<img src="https://img.shields.io/badge/lang-Italiano-blue.svg?style=plastic" height="25" />](README.it.md)
 
-[![buy-me-coffees](https://i.imgur.com/3MDbAtw.png)](https://buymeacoffee.com/huchukato)
 [![Discord](https://img.shields.io/discord/1578889783093231737?style=for-the-badge&logo=discord&logoColor=white&label=Discord&color=5865F2)](https://discord.gg/kFJ26Hvazm) <a href="https://ko-fi.com/S6S21U9QDE"><img src="https://ko-fi.com/img/githubbutton_sm.svg" height="28" alt="ko-fi"></a>
 
 [demo](https://github.com/user-attachments/assets/d55e4159-a524-4b05-b8d2-3c62ad6b207f)
@@ -22,7 +21,7 @@
 
 ## 🎯 About
 
-**ComfyUI-TagComplete** is an advanced extension that brings professional-grade tag completion and wildcard sub-selection to ComfyUI, inspired by the renowned a1111-sd-webui-tagcomplete. Designed for AI artists and prompt engineers who demand precision and efficiency in their workflow.
+**ComfyUI-TagForge** is an advanced extension that brings professional-grade tag completion and wildcard sub-selection to ComfyUI, inspired by the renowned a1111-sd-webui-tagcomplete. Designed for AI artists and prompt engineers who demand precision and efficiency in their workflow.
 
 ### 🚀 What Makes It Special
 
@@ -47,7 +46,7 @@ The standout feature is the **wildcard sub-selection system** - type `__`, selec
 
 ## ⚙️ Wildcard Processor Node
 
-**ComfyUI-TagComplete** now includes a powerful **WildcardProcessor** node that brings advanced prompt processing capabilities directly to your ComfyUI workflows, eliminating the need to install the entire Impact Pack just for wildcard processing.
+**ComfyUI-TagForge** includes a powerful **WildcardProcessor** node that brings advanced prompt processing capabilities directly to your ComfyUI workflows, eliminating the need to install the entire Impact Pack just for wildcard processing.
 
 ### 🎯 Features
 
@@ -96,11 +95,17 @@ Output: apple, orange fruits
 ### 🔧 Node Inputs
 
 - **text** (STRING, required): The prompt text containing wildcards and dynamic options
-- **seed** (INT, optional): Randomization seed (0 = random seed)
+- **seed** (INT, optional): Randomization seed (0 = random)
+- **populated_text** (STRING, optional): Shows the expanded result in populate mode; editable source text in fixed/reproduce modes
+- **mode** (optional): `populate` expands `text` on each queue · `fixed` uses `populated_text` as-is · `reproduce` uses `populated_text` once, then switches back to populate
+- **deduplicate** (BOOLEAN, optional): Reduce the probability of options already used this session
+- **downvote_factor** (FLOAT, optional): Probability multiplier applied for each previous use
+- **base_model** (optional): Quality preset — `None`, `Pony` or `Illustrious` — sets the positive prefix and negative prompt
 
 ### 📤 Node Outputs
 
 - **processed_text** (STRING): The fully processed prompt with all wildcards resolved
+- **negative** (STRING): The negative prompt from the selected `base_model` preset
 
 ### 🚀 Workflow Integration
 
@@ -139,6 +144,8 @@ This version introduces **a1111-sd-webui-tagcomplete style wildcard sub-selectio
 5. Impact-Pack wildcards
 6. Impact-Pack.ini custom paths
 
+Both `.txt` and `.yaml` wildcard files are supported (nested YAML keys flatten to `path/to/leaf`). The bundled sets (`pmp/`, `mmh3/`, `ltx/`, `qwen21/`) mirror-sync from [ComfyUI-Garage](https://github.com/huchukato/ComfyUI-Garage) at every ComfyUI start — additions, edits and deletions propagate automatically.
+
 This extension is based on [ComfyUI-Custom-Scripts](https://github.com/pythongosssss/ComfyUI-Custom-Scripts).
 
 The following files in the tags folder are based on or inspired by [a1111-sd-webui-tagcomplete](https://github.com/DominikDoom/a1111-sd-webui-tagcomplete):
@@ -152,7 +159,7 @@ Additionally, this extension includes **wildcard sub-selection functionality** i
 ## Install
 ```
 cd ComfyUI/custom_nodes
-git clone https://github.com/huchukato/comfy-tagcomplete.git
+git clone https://github.com/huchukato/ComfyUI-TagForge.git
 ```
 
 ### 📁 Manual Wildcard Setup (Optional)
@@ -161,7 +168,7 @@ If you're installing manually or want to use wildcards with Impact Pack, you may
 
 1. **Copy wildcards to Impact Pack:**
    ```bash
-   cp -r /path/to/comfy-tagcomplete/wildcards /path/to/ComfyUI/custom_nodes/comfyui-impact-pack/wildcards/
+   cp -r /path/to/ComfyUI-TagForge/wildcards /path/to/ComfyUI/custom_nodes/comfyui-impact-pack/wildcards/
    ```
 
 2. **Restart ComfyUI** to load the new wildcards
@@ -179,7 +186,7 @@ If you're installing manually or want to use wildcards with Impact Pack, you may
 - `Extra Tags file`
   - Additional tags CSV file
   - Targets **only CSV files starting with 'extra'** in the tags folder
-- `Translate file` ⭐new
+- `Translate file`
   - Set a translation file
 - `Delimiter`
   - Tag separator character
@@ -203,7 +210,7 @@ If you're installing manually or want to use wildcards with Impact Pack, you may
   - Include Embedding files in suggestions
 - `Enable LoRAs`
   - Include LoRA files in suggestions
-- `Enable Wildcards` ⭐new
+- `Enable Wildcards`
   - Include wildcards in suggestions
 - `Restrict Alias`
   - When ON, Aliases (like 1girls => 1girl) are only displayed on exact match
@@ -233,16 +240,4 @@ Multiple prefixes can be set.
 
 ## 📋 Changelog
 
-### v2.1.1 - Critical Wildcard Processor Fixes
-- **Fixed nested wildcard processing** - Now properly processes wildcards like `__pmp/prmpt/lctns/rndmlctns__`
-- **Fixed dynamic prompts** - Correctly handles `{__indoor__|__outdoor__|__special__}` with nested wildcards
-- **Impact Pack compatibility** - Implemented original Impact Pack processing logic
-- **Pattern matching** - Added depth-agnostic wildcard pattern matching
-- **Stable reference point** - This commit serves as the stable working baseline
-
-### v2.0.0 - Wildcard Sub-Selection Feature
-- **Wildcard option selection** in a1111-sd-webui-tagcomplete style
-- **Auto-show options** when inserting wildcards
-- **Keyboard navigation** with arrow keys and Enter
-- **Category filtering** and prefix support
-- **WildcardProcessor node** for advanced wildcard processing
+See [CHANGELOG.md](CHANGELOG.md) for the full history, or [releases](https://github.com/huchukato/ComfyUI-TagForge/releases) for per-version notes.
