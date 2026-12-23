@@ -5,7 +5,7 @@ import { injectForgeTheme, fxEl, fxGroupWidgets, fxDOMPanel, fxSegBar, fxMirrorW
 // knobs collapsed into a styled section. Values still serialize into the
 // workflow. User/workflow-saved node colours are preserved.
 
-const NODE_THEME = { nodeColor: "#b45309", nodeBgColor: "#451a03", width: 360 };
+const NODE_THEME = { nodeColor: "#7c5cff", nodeBgColor: "#221c3f", width: 360 };
 
 const LAYOUT = [
     ["Settings", ["deduplicate", "downvote_factor", "base_model"]],
