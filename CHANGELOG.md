@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.5.9 — 2026-12-23
+- Pony negative preset now includes `artist name` alongside `watermark` and `signature` — anti-signature tags complete for style models trained on signed artwork
+- Fixed wildcard sub-selection: the options dropdown is no longer replaced by a tag search after inserting a wildcard, and expansion no longer reopens a search dropdown
+- WildcardProcessor auto-fit on reload: nodes only keep a custom height if the user resized them (persisted in the workflow), otherwise they fit their content again
+
+
 ## 2.5.8 — 2026-12-23
 - Fixed node size still collapsing after page refresh or Settings toggle — the Forge UI auto-resize now applies only the content delta to the current height, so user-resized and workflow-restored sizes are preserved in every case
 
