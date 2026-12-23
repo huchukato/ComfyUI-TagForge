@@ -79,8 +79,8 @@ app.registerExtension({
             return ret;
         };
 
-        const origConfigure = nodeType.prototype.onConfigure;
-        nodeType.prototype.onConfigure = function () {
+        const origConfigure = nodeType.prototype.configure;
+        nodeType.prototype.configure = function () {
             const ret = origConfigure?.apply(this, arguments);
             this.color = NODE_THEME.nodeColor;
             this.bgcolor = NODE_THEME.nodeBgColor;

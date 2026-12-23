@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.5.6 — 2026-12-23
+- WildcardProcessor gets the Forge look: ForgeHub violet palette (applied on create, load and node recreate), `mode`/`control_after_generate` as segmented pill bars, `seed` as a styled field, rarely-touched knobs in a collapsible Settings section
+- Fixed: same-seed wildcard expansion no longer repeats the same picks for every wildcard — the RNG is now keyed on seed + source text, so each `__wildcard__` draws its own stream while staying reproducible per text
+
 ## 2.5.5 — 2026-12-23
 - WildcardProcessor gets the shared Forge UI look: amber-themed panel with a collapsible Settings section mirroring the `deduplicate`/`downvote_factor`/`base_model` widgets. Bundles the shared `forge_ui.js` + `forge_theme.css` kit
 
