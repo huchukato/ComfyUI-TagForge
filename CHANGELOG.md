@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.5.8 — 2026-12-23
+- Fixed node size still collapsing after page refresh or Settings toggle — the Forge UI auto-resize now applies only the content delta to the current height, so user-resized and workflow-restored sizes are preserved in every case
+
 ## 2.5.7 — 2026-12-23
 - Fixed WildcardProcessor collapsing to the default size on every page reload — the Forge UI auto-resize now adopts the workflow-saved height on first pass and no longer stomps user-resized nodes
 
