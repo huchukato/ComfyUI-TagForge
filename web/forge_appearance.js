@@ -31,6 +31,7 @@ app.registerExtension({
             const buildSegs = (node) => {
                 if (node.__fxSegsDone) return;
                 const segPanel = fxEl("div", "fx-panel");
+                segPanel.style.setProperty("--fx-accent", node.color || NODE_THEME.nodeColor);
                 const seedGroup = fxEl("div", "fx-seg-group");
                 const seedW = node.widgets?.find((w) => w.name === "seed");
                 if (seedW) {
@@ -69,6 +70,7 @@ app.registerExtension({
             this.__fxBuildSegs = buildSegs;
 
             const panel = fxEl("div", "fx-panel");
+            panel.style.setProperty("--fx-accent", this.color || NODE_THEME.nodeColor);
             const refreshes = LAYOUT.map(([title, names]) =>
                 fxGroupWidgets(this, panel, title, names)
             );
