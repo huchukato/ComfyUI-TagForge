@@ -4,6 +4,7 @@ import math
 import os
 import re
 import threading
+import zlib
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
@@ -142,7 +143,8 @@ class WildcardLoader:
             return ""
         cls.load()
         text = cls._remove_comments(text)
-        random_gen = np.random.default_rng(seed)
+        rng_seed = None if seed is None else (int(seed), zlib.crc32(text.encode("utf-8")))
+        random_gen = np.random.default_rng(rng_seed)
         for _ in range(100):
             original = text
             text = cls.QUANTIFIER_RE.sub(
