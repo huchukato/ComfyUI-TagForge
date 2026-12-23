@@ -22,8 +22,8 @@ app.registerExtension({
             const ret = origCreated?.apply(this, arguments);
             injectForgeTheme();
 
-            if (!this.color) this.color = NODE_THEME.nodeColor;
-            if (!this.bgcolor) this.bgcolor = NODE_THEME.nodeBgColor;
+            this.color = NODE_THEME.nodeColor;
+            this.bgcolor = NODE_THEME.nodeBgColor;
             this.size = this.size || [NODE_THEME.width, 80];
             this.size[0] = Math.max(this.size[0], NODE_THEME.width);
 
@@ -82,6 +82,8 @@ app.registerExtension({
         const origConfigure = nodeType.prototype.onConfigure;
         nodeType.prototype.onConfigure = function () {
             const ret = origConfigure?.apply(this, arguments);
+            this.color = NODE_THEME.nodeColor;
+            this.bgcolor = NODE_THEME.nodeBgColor;
             this.__fxBuildSegs?.(this);
             this.__fxRefresh?.();
             return ret;
