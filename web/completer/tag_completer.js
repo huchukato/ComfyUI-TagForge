@@ -175,6 +175,21 @@ export class TagCompleter {
     handleInput(e) {
         if (!this.settings.enable) return;
 
+        // Evento input sintetico generato da insertAtCursor: non far partire
+        // una ricerca che sostituirebbe il dropdown appena mostrato.
+        if (this.suppressNextUpdate) {
+            this.suppressNextUpdate = false;
+            return;
+        }
+
+        // Digitare mentre le opzioni wildcard sono armate le disarma:
+        // la ricerca riparte normalmente.
+        if (this.isInWildcardMode) {
+            this.isInWildcardMode = false;
+            this.originalWildcardResult = null;
+            this.originalSearchInfo = null;
+        }
+
         this.debouncedUpdate();
     }
 
@@ -235,6 +250,7 @@ export class TagCompleter {
             const insertValue = this.textProcessor.createInsertValue(result, searchInfo, afterCursor);
             const replaceLength = this.textProcessor.getReplaceLength(searchInfo);
 
+            this.suppressNextUpdate = true;
             this.helper.insertAtCursor(insertValue, replaceLength);
             
             // Mostra le opzioni dopo un breve ritardo per assicurarsi che il dropdown sia visibile
@@ -285,6 +301,7 @@ export class TagCompleter {
                 this.element.selectionEnd = closestMatch.end;
                 
                 // Inserisci l'opzione sostituendo la wildcard
+                this.suppressNextUpdate = true;
                 this.helper.insertAtCursor(result.value, 0, 0);
                 
                 // Resetta la modalità wildcard
@@ -363,6 +380,9 @@ export class TagCompleter {
     
     // --- 補間候補を更新 ---
     async update() {
+        // Opzioni wildcard armate: non sostituire il dropdown con una ricerca.
+        if (this.isInWildcardMode) return;
+
         if (this.searchEngine.isUpdating()) return;
 
         const currentSequence = this.searchEngine.getNextSequence();
@@ -444,6 +464,7 @@ export class TagCompleter {
                     this.element.selectionEnd = endPos;
 
                     // Inserisci l'opzione
+                    this.suppressNextUpdate = true;
                     this.helper.insertAtCursor(result.value, wildcardText.length);
                     setTimeout(() => this.dropdownController.hide(), 150);
 
