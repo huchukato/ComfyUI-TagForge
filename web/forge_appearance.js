@@ -1,5 +1,5 @@
 import { app } from "/scripts/app.js";
-import { injectForgeTheme, fxEl, fxGroupWidgets, fxDOMPanel, fxSegBar, fxHideWidget } from "./js/forge_ui.js";
+import { injectForgeTheme, fxEl, fxGroupWidgets, fxDOMPanel, fxSegBar, fxMirrorWidget, fxHideWidget } from "./js/forge_ui.js";
 
 // Forge UI pass for the Wildcard Processor — ForgeHub palette, rarely-touched
 // knobs collapsed into a styled section. Values still serialize into the
@@ -31,16 +31,31 @@ app.registerExtension({
             const buildSegs = (node) => {
                 if (node.__fxSegsDone) return;
                 const segPanel = fxEl("div", "fx-panel");
-                for (const [name, lbl] of [["mode", "mode"], ["control_after_generate", "seed control"]]) {
-                    const w = node.widgets?.find((w) => w.name === name);
-                    if (!w?.options?.values) continue;
-                    fxHideWidget(w);
-                    const row = fxEl("div", "fx-row");
-                    row.append(fxEl("span", "fx-label", lbl));
-                    const s = fxSegBar(w);
-                    row.append(s.el);
+                const seedGroup = fxEl("div", "fx-seg-group");
+                const seedW = node.widgets?.find((w) => w.name === "seed");
+                if (seedW) {
+                    fxHideWidget(seedW);
+                    const m = fxMirrorWidget(seedW);
+                    segSyncs.push(m.sync);
+                    seedGroup.append(m.el);
+                }
+                const ctrlW = node.widgets?.find((w) => w.name === "control_after_generate");
+                if (ctrlW?.options?.values) {
+                    fxHideWidget(ctrlW);
+                    const s = fxSegBar(ctrlW);
+                    seedGroup.append(s.el);
                     segSyncs.push(s.sync);
-                    segPanel.append(row);
+                }
+                if (seedGroup.childNodes.length > 1) segPanel.append(seedGroup);
+                const modeW = node.widgets?.find((w) => w.name === "mode");
+                if (modeW?.options?.values) {
+                    fxHideWidget(modeW);
+                    const group = fxEl("div", "fx-seg-group");
+                    group.append(fxEl("span", "fx-label", "mode"));
+                    const s = fxSegBar(modeW);
+                    group.append(s.el);
+                    segSyncs.push(s.sync);
+                    segPanel.append(group);
                 }
                 if (!segPanel.childNodes.length) return;
                 const segWidget = fxDOMPanel(node, "forge_controls", segPanel);

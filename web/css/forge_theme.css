@@ -344,6 +344,22 @@ input[type="number"].fx-field {
     flex-wrap: wrap;
 }
 
+.fx-seg-group {
+    margin: 2px 0 6px;
+}
+.fx-seg-group .fx-label {
+    display: block;
+    flex: none;
+    margin-bottom: 4px;
+}
+.fx-seg-group .fx-seg {
+    width: 100%;
+}
+.fx-seg-group .fx-seg button {
+    flex: 1 1 auto;
+    text-align: center;
+}
+
 .fx-seg button {
     padding: 4px 10px;
     border-radius: 6px;
