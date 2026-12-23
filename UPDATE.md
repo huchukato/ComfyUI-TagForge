@@ -2,6 +2,10 @@
 
 All notable changes to ComfyUI-TagForge will be documented in this file.
 
+## [2.5.5] - 2026-12-23
+
+- WildcardProcessor gets the shared Forge UI look: amber-themed panel with a collapsible Settings section mirroring the `deduplicate`/`downvote_factor`/`base_model` widgets. Bundles the shared `forge_ui.js` + `forge_theme.css` kit.
+
 ## [2.4.0] - 2026-12-05
 
 - Bundled wildcard library fully resynced from Garage: new `pmp/rndm` hub exposes `__pmp/rndm/*` recipe wildcards (char families incl. futa/male-nsfw, 7 act pools, 12 ready-made scenes), new `pmp/blwjobclean` non-cum mirror set, `ltx/` (camera, music, style, nsfw, vfx) and `qwen21/edit` folders bundled, `prmpt/imgcmp` split into `camera` + `artstyle`, new `prmpt/eyes` list, dropped `prmpt/styles`. Offline fallback wildcard list updated to the full 33-file set.

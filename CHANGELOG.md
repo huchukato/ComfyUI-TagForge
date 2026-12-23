@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.5.5 — 2026-12-23
+- WildcardProcessor gets the shared Forge UI look: amber-themed panel with a collapsible Settings section mirroring the `deduplicate`/`downvote_factor`/`base_model` widgets. Bundles the shared `forge_ui.js` + `forge_theme.css` kit
+
 ## 2.5.3 — 2026-12-09
 - Fixed `__wildcard__` autocomplete showing no wildcards: the wildcards search table could stay empty — the setting's onChange never fires for a never-touched default (now synced to the backend on page setup), the Garage sync repopulated files without reloading the table (now reloads when wildcards are enabled), and the Enable toggle rebuilt the DB without wildcards (now included)
 - Fixed `__` term extraction in prose: `@2B __mmh3` joined the preceding text into the search term so nothing matched — an unclosed `__` now starts the term
