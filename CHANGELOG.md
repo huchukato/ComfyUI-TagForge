@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.5.7 — 2026-12-23
+- Fixed WildcardProcessor collapsing to the default size on every page reload — the Forge UI auto-resize now adopts the workflow-saved height on first pass and no longer stomps user-resized nodes
+
 ## 2.5.6 — 2026-12-23
 - WildcardProcessor gets the Forge look: ForgeHub violet palette (applied on create, load and node recreate), `mode`/`control_after_generate` as segmented pill bars, `seed` as a styled field, rarely-touched knobs in a collapsible Settings section
 - Fixed: same-seed wildcard expansion no longer repeats the same picks for every wildcard — the RNG is now keyed on seed + source text, so each `__wildcard__` draws its own stream while staying reproducible per text
