@@ -3,6 +3,14 @@
 All notable changes to ComfyUI-TagForge will be documented in this file.
 
 
+## [2.5.13] - 2026-12-24
+
+- Wildcard Processor rebuilt as a full Forge face: styled prompt/result textareas (tag completer included), mode seg bar, seed row, settings section
+- Zoom-aware popup menus replace native selects (base_model and all combo mirrors)
+- Per-node accent colour: gear button in the Settings header
+- Node height now computed instead of measured; muted violet title bar
+
+
 ## [2.5.12] - 2026-12-24
 
 - Forge node sizing made deterministic: dropped the unreliable user-resize flag (programmatic setSize calls polluted it, so inflated heights were preserved forever). The node now always snaps to the computed content height; width stays user-resizable.
