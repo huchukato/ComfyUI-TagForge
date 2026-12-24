@@ -64,7 +64,9 @@ export function fxDOMPanel(node, name, el) {
         const cur = node.size?.[1] ?? 0;
         const delta = size[1] - node.__fxH;
         if (Math.abs(delta) <= 2) return;
-        autoSet(Math.max(node.size?.[0] ?? 0, size[0]), Math.max(size[1], cur + delta));
+        const userResized = node.__fxUserResized || node.properties?.__fxUserResized;
+        const extra = userResized ? Math.max(0, cur - node.__fxH) : 0;
+        autoSet(Math.max(node.size?.[0] ?? 0, size[0]), size[1] + extra);
         node.__fxH = size[1];
         node.setDirtyCanvas?.(true, true);
     };
@@ -100,9 +102,11 @@ export function fxSection(node, title, { open = false } = {}) {
             const size = node.computeSize();
             const delta = size[1] - (node.__fxH ?? size[1]);
             const cur = node.size?.[1] ?? 0;
+            const userResized = node.__fxUserResized || node.properties?.__fxUserResized;
+            const extra = userResized ? Math.max(0, cur - node.__fxH) : 0;
             node.__fxAuto = true;
             try {
-                node.setSize?.([Math.max(node.size?.[0] ?? 0, size[0]), Math.max(size[1], cur + delta)]);
+                node.setSize?.([Math.max(node.size?.[0] ?? 0, size[0]), size[1] + extra]);
             } finally { node.__fxAuto = false; }
             node.__fxH = size[1];
         });

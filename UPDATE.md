@@ -2,6 +2,11 @@
 
 All notable changes to ComfyUI-TagForge will be documented in this file.
 
+
+## [2.5.10] - 2026-12-24
+
+- Fixed Forge nodes growing oversized on load: the auto-resize no longer adds the size delta on top of the frontend-grown height (double-count). Nodes now target the exact computed height, keeping only the extra space the user added manually.
+
 ## [2.5.6] - 2026-12-23
 
 - WildcardProcessor gets the Forge look: ForgeHub violet palette (applied on create, load and node recreate), `mode`/`control_after_generate` as segmented pill bars, `seed` as a styled field, rarely-touched knobs in a collapsible Settings section.
