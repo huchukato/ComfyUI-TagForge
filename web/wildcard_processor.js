@@ -153,6 +153,9 @@ async function prepareWildcardNodes(appRef, _queueNodeIds) {
             continue;
         }
 
+        const prepopulated = node.__tagforge_prepopulated === true;
+        node.__tagforge_prepopulated = false;
+
         let seed = seedWidget?.value ?? 0;
         if (mode === MODES.REPRODUCE) {
             const stored = getReproduceSeed(node);
@@ -171,28 +174,36 @@ async function prepareWildcardNodes(appRef, _queueNodeIds) {
             mode,
         };
 
-        try {
-            const res = await processWildcards(payload);
-            const processedText =
-                res?.processed_text ?? res?.text ?? (res?.result ? res.result[0] : undefined);
-            const returnedSeed = res?.seed ?? res?.used_seed;
+        if (!prepopulated) {
+            try {
+                const res = await processWildcards(payload);
+                const processedText =
+                    res?.processed_text ?? res?.text ?? (res?.result ? res.result[0] : undefined);
+                const returnedSeed = res?.seed ?? res?.used_seed;
 
-            if (processedText !== undefined && populatedTextWidget) {
-                populatedTextWidget.value = processedText;
+                if (processedText !== undefined && populatedTextWidget) {
+                    populatedTextWidget.value = processedText;
+                }
+                if (mode === MODES.REPRODUCE && returnedSeed !== undefined) {
+                    setReproduceSeed(node, returnedSeed);
+                }
+                if (
+                    returnedSeed !== undefined &&
+                    seedWidget &&
+                    (mode === MODES.REPRODUCE || seed !== 0)
+                ) {
+                    seedWidget.value = returnedSeed;
+                }
+            } catch (error) {
+                console.error("[TagForge] Pre-queue wildcard processing failed:", error);
             }
-            if (mode === MODES.REPRODUCE && returnedSeed !== undefined) {
-                setReproduceSeed(node, returnedSeed);
-            }
-            if (
-                returnedSeed !== undefined &&
-                seedWidget &&
-                (mode === MODES.REPRODUCE || seed !== 0)
-            ) {
-                seedWidget.value = returnedSeed;
-            }
-            if (modeWidget) modeWidget.value = mode;
-        } catch (error) {
-            console.error("[TagForge] Pre-queue wildcard processing failed:", error);
+        }
+
+        // Serialize as "fixed" so the backend emits populated_text verbatim —
+        // expanding again at execution would diverge from the shown RESULT
+        // (dedup bookkeeping would already count this pass's picks).
+        if (modeWidget && populatedTextWidget?.value) {
+            modeWidget.value = MODES.FIXED;
         }
     }
 }

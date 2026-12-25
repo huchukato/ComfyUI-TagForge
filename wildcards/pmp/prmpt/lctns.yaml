@@ -53,7 +53,6 @@ pmp:
       - waiting room
       - dungeon
       - prison cell
-      - sex dungeon
       - barn
       - laboratory
       nsfw:
@@ -86,6 +85,8 @@ pmp:
       - throne room
       - dungeon
       - sex dungeon
+      - sex shop
+      - slave market
       - prison cell
       - barn
       - garage
@@ -111,8 +112,6 @@ pmp:
       - arcade
       - castle
       - warehouse
-      - sex shop
-      - slave market
       - mall
       - beach
       - shore
@@ -321,7 +320,6 @@ pmp:
       - flower shop
       - pharmacy
       - salon
-      - sex shop
       - supermarket
       - weapon shop
       - skyscraper
@@ -347,7 +345,6 @@ pmp:
       - running track
       - market
       - market stall
-      - slave market
       - space
       - public
       - inside

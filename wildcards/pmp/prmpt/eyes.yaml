@@ -2,26 +2,27 @@ pmp:
   prmpt:
     eyes:
       eyecolor:
-      - aqua eyes
-      - amber eyes
-      - black eyes
-      - blue eyes
       - brown eyes
-      - dark brown eyes
+      - blue eyes
       - green eyes
-      - grey eyes
       - hazel eyes
-      - light blue eyes
+      - amber eyes
+      - grey eyes
+      - dark brown eyes
       - light brown eyes
+      - light blue eyes
       - light green eyes
-      - orange eyes
-      - pink eyes
+      eyecolor_fantasy:
+      - aqua eyes
+      - violet eyes
       - purple eyes
       - red eyes
+      - pink eyes
+      - orange eyes
       - silver eyes
-      - violet eyes
-      - white eyes
       - yellow eyes
+      - black eyes
+      - white eyes
       eyeshape:
       - tareme
       - tsurime
@@ -31,9 +32,7 @@ pmp:
       - narrowed eyes
       - half-closed eyes
       - wide eyes
-      - bedroom eyes
       - sleepy eyes
-      - cat eyes
       - almond-shaped eyes
       eyexprss:
       - bedroom eyes

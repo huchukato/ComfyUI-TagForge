@@ -1,0 +1,24 @@
+# MiniMax H3 voice descriptors — fill the [VOICE] slot in Picture-Talk-from-Typed-Words.
+# Use __mmh3/voice__ for a random voice, or __mmh3/voice/<type>__.
+mmh3:
+  voice:
+    female:
+    - "a young woman with a warm, friendly, clear voice"
+    - "a young woman with a bright, energetic voice"
+    - "a woman with a calm, soothing voice"
+    - "a woman with a confident, professional voice"
+    - "a woman with a soft, breathy voice"
+    - "an elderly woman with a raspy, slow voice"
+    male:
+    - "a young man with a warm, friendly voice"
+    - "a man with a deep, resonant voice"
+    - "a man with a calm, measured voice"
+    - "a man with a gravelly, rough voice"
+    - "a man with a confident, energetic voice"
+    - "an elderly man with a shaky, gentle voice"
+    persona:
+    - "a cheerful child with a high-pitched, playful voice"
+    - "a dramatic narrator with a deep, theatrical voice"
+    - "an excited speaker with a fast, enthusiastic voice"
+    - "a shy speaker with a quiet, hesitant voice"
+    - "a storyteller with a warm, engaging voice"

@@ -1,5 +1,6 @@
 import { app } from "/scripts/app.js";
 import { injectForgeTheme, fxEl, fxGroupWidgets, fxDOMPanel, fxSegBar, fxHideWidget, fxApplyAccent, fxAccentButton } from "./js/forge_ui.js";
+import { processWildcards, MODES } from "./wildcard_processor.js";
 
 // Forge face for WildcardProcessor: one styled body replaces the stock widget
 // stack — prompt textarea (the tag completer attaches to it like to any other
@@ -96,6 +97,68 @@ function buildFace(node) {
     const refresh = fxGroupWidgets(node, root, "Settings", ["deduplicate", "downvote_factor", "base_model"]);
     syncs.push(refresh);
     root.querySelector(".fx-section-head")?.append(fxAccentButton(node, root, NODE_THEME.accentColor));
+
+    // ── generate bar: expand wildcards first, then queue ───────────
+    const dedupW = findWidget(node, "deduplicate");
+    const factorW = findWidget(node, "downvote_factor");
+    const baseModelW = findWidget(node, "base_model");
+    const bar = fxEl("div", "fx-bar");
+    const statusEl = fxEl("span", "fx-status");
+    const genBtn = fxEl("button", "fx-btn primary", "Generate");
+    genBtn.type = "button";
+    const rerollBtn = fxEl("button", "fx-btn", "Re-roll");
+    rerollBtn.type = "button";
+    bar.append(genBtn, rerollBtn, statusEl);
+    root.append(bar);
+
+    const populateNow = async () => {
+        const mode = modeW?.value === MODES.REPRODUCE ? MODES.REPRODUCE : MODES.POPULATE;
+        const res = await processWildcards({
+            text: textW?.value ?? "",
+            seed: seedW?.value ?? 0,
+            populated_text: popW?.value ?? "",
+            deduplicate: dedupW?.value ?? true,
+            downvote_factor: factorW?.value ?? 0.5,
+            base_model: baseModelW?.value ?? "Pony",
+            mode,
+        });
+        const processed = res?.processed_text ?? res?.text;
+        if (processed !== undefined && popW) popW.value = processed;
+        const returnedSeed = res?.seed ?? res?.used_seed;
+        if (returnedSeed !== undefined && seedW) seedW.value = returnedSeed;
+        // The pre-queue hook must not re-roll over this: the next queued
+        // job serializes exactly this populated_text.
+        node.__tagforge_prepopulated = true;
+        syncs.forEach((s) => s());
+    };
+
+    genBtn.onclick = async () => {
+        genBtn.disabled = rerollBtn.disabled = true;
+        statusEl.textContent = "generating…";
+        try {
+            await populateNow();
+            statusEl.textContent = "";
+            app.queuePrompt(0, 1);
+        } catch (e) {
+            statusEl.textContent = "failed";
+            console.error("[TagForge] Generate failed:", e);
+        } finally {
+            genBtn.disabled = rerollBtn.disabled = false;
+        }
+    };
+    rerollBtn.onclick = async () => {
+        rerollBtn.disabled = true;
+        statusEl.textContent = "generating…";
+        try {
+            await populateNow();
+            statusEl.textContent = "";
+        } catch (e) {
+            statusEl.textContent = "failed";
+            console.error("[TagForge] Re-roll failed:", e);
+        } finally {
+            rerollBtn.disabled = false;
+        }
+    };
 
     return { root, sync: () => syncs.forEach((s) => s()), result: resultEl };
 }

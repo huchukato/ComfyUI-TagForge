@@ -1,5 +1,6 @@
 # MiniMax H3 NSFW wildcards — natural-language motion descriptions.
 # Single acts: __mmh3/nsfw/act/<name>__ — seamless loops: __mmh3/nsfw/loop/<name>__
+# Scenes: __mmh3/nsfw/scene/<name>__ — multi-beat arcs (undress, tease, act), meant as a whole idea the planner maps to shots
 mmh3:
   nsfw:
     act:
@@ -66,6 +67,24 @@ mmh3:
       - "The woman kneels between two men, one thrusting into her from behind while she takes the other in her mouth, her body rocking between them {in a steady rhythm|with rising intensity}."
       - "Spitroast: one man penetrates her from behind gripping her hips while the other holds her head gently as she sucks him, all three moving at a {steady|quickening} tempo."
       - "Double penetration: the woman straddles one man taking him in her vagina while the second man enters her ass from behind, both moving in a careful shared rhythm, her moans rising with each stroke."
+    scene:
+      undress_solo:
+      - "The woman stands in a {dimly lit bedroom|warm hotel room|sunlit living room} and slowly undresses for the camera, slipping each piece off with deliberate slowness; once naked she lies back on the bed and touches herself, keeping eye contact."
+      - "She poses for the camera and peels her clothes off one piece at a time, running her hands over her bare skin as it is revealed, then settles back and slides a hand between her thighs."
+      solo_tease:
+      - "Still dressed, she teases the camera, cupping her breasts and squeezing them through the fabric, then slides a hand between her thighs over the clothing before undressing completely."
+      - "A slow striptease: she sways and lifts her top to flash the camera, rolls her hips as the skirt drops, then stands naked, touching her breasts and looking into the lens."
+      foreplay_to_sex:
+      - "The couple kisses on the couch, clothes coming off piece by piece, his hands on her breasts before she kneels and takes him in her mouth; then he lays her back on the bed and enters her {slowly|in one deep stroke}."
+      - "They make out standing, hands undressing each other until she is naked against the wall; he lifts her leg over his arm and thrusts into her standing."
+      oral_to_sex:
+      - "She undresses him and sucks his penis on her knees, looking up, then he pulls her up, bends her over {the bed|the couch|the table} and takes her from behind."
+      - "She gives him a slow blowjob on the edge of the bed, then climbs on top and rides him, her breasts swaying as she moves."
+      undress_to_couple:
+      - "The woman strips slowly for the man watching her; he joins her, they kiss while his hands explore her body, then he lifts her onto the bed and they have sex."
+      - "She does a slow striptease in front of him until she is naked, he pulls her close and they move to the bed, ending with her on top riding him."
+      lazy_morning:
+      - "She wakes in bed and stretches, the sheet sliding off her bare skin; she touches herself lazily under the covers before sitting up naked."
     loop:
       generic:
       - "The motion continues in a steady cyclic rhythm, {rocking back and forth|oscillating smoothly|swaying continuously|rotating slowly}, returning to the exact starting pose by the end, locked-off camera, stable lighting."

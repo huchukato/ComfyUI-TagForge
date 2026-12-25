@@ -1,0 +1,21 @@
+# MiniMax H3 talking-action wildcards — fill the [ACTION] slot in Picture-Talk-from-Typed-Words.
+# Use __mmh3/action__ for a random gesture. Entries are subject-neutral,
+# universal speaking mannerisms only — no objects, no scene assumptions.
+mmh3:
+  action:
+    gaze:
+    - "the subject looks into the camera and talks to the viewer"
+    - "the subject looks slightly off-camera while speaking, then back at the viewer"
+    - "the subject makes steady eye contact with the viewer"
+    nod:
+    - "the subject nods gently while speaking"
+    - "the subject nods along with light head movements as they talk"
+    - "the subject tilts their head slightly while talking"
+    smile:
+    - "the subject speaks with a warm, gentle smile"
+    - "the subject breaks into a natural smile mid-sentence"
+    - "the subject keeps a soft, friendly expression while talking"
+    gesture:
+    - "the subject talks with small natural movements of one hand"
+    - "the subject accompanies the speech with relaxed hand gestures"
+    - "the subject raises an eyebrow while emphasizing a point"

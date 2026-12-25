@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.5.14 — 2026-12-25
+- WildcardProcessor: RESULT always matches what the sampler actually gets — the pre-queue expansion is now serialized as `mode: fixed` so the backend emits `populated_text` verbatim instead of re-expanding (the second expansion diverged under dedup bookkeeping)
+- WildcardProcessor gets a Generate action bar: **Generate** expands wildcards, shows the result, then queues the job with exactly that prompt; **Re-roll** re-expands the preview without queueing (the next queue uses it)
+- Bundled wildcards resynced from Garage: new `krea2` and `photo` sets, mmh3 gains `action`/`sound`/`voice`, pmp pools updated (`rndm` gains `combo-lb`, `dynmc` merged into `camera`, `lens` moved to `photo` namespace)
+
 ## 2.5.9 — 2026-12-23
 - Pony negative preset now includes `artist name` alongside `watermark` and `signature` — anti-signature tags complete for style models trained on signed artwork
 - Fixed wildcard sub-selection: the options dropdown is no longer replaced by a tag search after inserting a wildcard, and expansion no longer reopens a search dropdown

@@ -1,0 +1,23 @@
+# MiniMax H3 soundscape descriptors — fill the [SOUND] slot in Picture-Talk-from-Typed-Words.
+# Use __mmh3/sound__ for a random ambience, or __mmh3/sound/<type>__.
+# Entries describe the room/environment tone around the voice.
+mmh3:
+  sound:
+    studio:
+    - "Dead silent studio; the voice is clear and close to the microphone."
+    - "Quiet room tone; the voice is clear and close to the camera."
+    - "Soft studio hush with a faint warm room reverb around the voice."
+    indoor:
+    - "Soft indoor ambience with a faint ticking clock in the background."
+    - "Cozy living-room tone with a distant fireplace crackle."
+    - "Busy café ambience with soft chatter and clinking cups."
+    - "Library-quiet room with occasional paper rustling."
+    nature:
+    - "Gentle outdoor ambience with birdsong and a light breeze."
+    - "Soft rain tapping on a window behind the voice."
+    - "Ocean waves rolling faintly in the background."
+    - "Night-time ambience with distant crickets."
+    urban:
+    - "Distant city traffic hum through a closed window."
+    - "Light street ambience with muffled footsteps passing by."
+    - "Subtle wind and distant traffic, an open balcony feel."
