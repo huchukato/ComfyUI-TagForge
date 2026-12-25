@@ -156,6 +156,12 @@ async function prepareWildcardNodes(appRef, _queueNodeIds) {
         const prepopulated = node.__tagforge_prepopulated === true;
         node.__tagforge_prepopulated = false;
 
+        if (mode === MODES.POPULATE && !prepopulated) {
+            // The backend expands per job (batch queues produce distinct
+            // prompts); RESULT is written back from ui.text via onExecuted.
+            continue;
+        }
+
         let seed = seedWidget?.value ?? 0;
         if (mode === MODES.REPRODUCE) {
             const stored = getReproduceSeed(node);

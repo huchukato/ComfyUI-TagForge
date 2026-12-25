@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.5.15 — 2026-12-25
+- WildcardProcessor: batch queues in populate mode produce distinct prompts per job again — plain Execute no longer serializes `fixed`, so the backend expands per job (dedup consumed once, exactly as before); RESULT is written back post-execution from `ui.text` with the text the job actually used. Generate/Re-roll still run the shown text verbatim
+
 ## 2.5.14 — 2026-12-25
 - WildcardProcessor: RESULT always matches what the sampler actually gets — the pre-queue expansion is now serialized as `mode: fixed` so the backend emits `populated_text` verbatim instead of re-expanding (the second expansion diverged under dedup bookkeeping)
 - WildcardProcessor gets a Generate action bar: **Generate** expands wildcards, shows the result, then queues the job with exactly that prompt; **Re-roll** re-expands the preview without queueing (the next queue uses it)
