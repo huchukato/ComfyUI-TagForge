@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.5.16 — 2026-12-25
+- WildcardProcessor: drop stale input/output sockets — widget-converted inputs (e.g. a `text`/`populated_text` STRING socket) and non-standard outputs rode in from old saves or duplicated nodes and rendered as phantom dots; the node declares no socket inputs at all, so every input entry is now swept on load and on connection changes
+
 ## 2.5.15 — 2026-12-25
 - WildcardProcessor: batch queues in populate mode produce distinct prompts per job again — plain Execute no longer serializes `fixed`, so the backend expands per job (dedup consumed once, exactly as before); RESULT is written back post-execution from `ui.text` with the text the job actually used. Generate/Re-roll still run the shown text verbatim
 

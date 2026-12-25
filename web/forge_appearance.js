@@ -163,6 +163,30 @@ function buildFace(node) {
     return { root, sync: () => syncs.forEach((s) => s()), result: resultEl };
 }
 
+// WildcardProcessor declares no socket inputs — every entry in node.inputs is
+// a stale remnant (widget-to-input experiments, older saves). Drop them all;
+// outputs are whitelisted and reindexed after removals.
+const VALID_OUT = /^(processed_text|negative)$/;
+function sweepStaleIO(node) {
+    for (let i = (node.inputs ?? []).length - 1; i >= 0; i--) {
+        node.removeInput(i);
+    }
+    let dirty = false;
+    for (let i = (node.outputs ?? []).length - 1; i >= 0; i--) {
+        if (!VALID_OUT.test(node.outputs[i].name ?? "")) {
+            node.removeOutput(i);
+            dirty = true;
+        }
+    }
+    if (!dirty) return;
+    node.outputs.forEach((o, i) => {
+        (o.links ?? []).forEach((id) => {
+            const l = node.graph?.links?.[id];
+            if (l) l.origin_slot = i;
+        });
+    });
+}
+
 app.registerExtension({
     name: "TagForge.ForgeAppearance",
 
@@ -170,6 +194,13 @@ app.registerExtension({
         if (nodeData.name !== "WildcardProcessor") return;
         if (nodeType.prototype._fxFacePatched) return;
         nodeType.prototype._fxFacePatched = true;
+
+        const origConn = nodeType.prototype.onConnectionsChange;
+        nodeType.prototype.onConnectionsChange = function () {
+            const ret = origConn?.apply(this, arguments);
+            if (!app.configuringGraph) sweepStaleIO(this);
+            return ret;
+        };
 
         const origCreated = nodeType.prototype.onNodeCreated;
         nodeType.prototype.onNodeCreated = function () {
@@ -207,5 +238,17 @@ app.registerExtension({
             this.__fxFace?.sync();
             return ret;
         };
+    },
+
+    loadedGraphNode(node) {
+        if (node?.comfyClass !== "WildcardProcessor") return;
+        if (!app.configuringGraph) return sweepStaleIO(node);
+        let tries = 0;
+        const t = setInterval(() => {
+            if (!app.configuringGraph || ++tries > 600) {
+                clearInterval(t);
+                if (!app.configuringGraph) sweepStaleIO(node);
+            }
+        }, 50);
     },
 });
