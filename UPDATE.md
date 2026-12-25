@@ -3,6 +3,11 @@
 All notable changes to ComfyUI-TagForge will be documented in this file.
 
 
+## [2.5.17] - 2026-12-25
+
+- Wildcard Processor: stale-IO sweep now also runs on node create/configure — fresh, pasted and duplicated nodes lose the widget-bound ghost sockets too, not just loaded ones
+
+
 ## [2.5.13] - 2026-12-24
 
 - Wildcard Processor rebuilt as a full Forge face: styled prompt/result textareas (tag completer included), mode seg bar, seed row, settings section

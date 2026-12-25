@@ -212,6 +212,7 @@ app.registerExtension({
             this.size = this.size || [NODE_THEME.width, 80];
             this.size[0] = Math.max(this.size[0], NODE_THEME.width);
 
+            sweepStaleIO(this);
             for (const w of this.widgets ?? []) fxHideWidget(w);
             const face = buildFace(this);
             fxApplyAccent(face.root, this.properties?.fxAccent || NODE_THEME.accentColor);
@@ -224,6 +225,7 @@ app.registerExtension({
         const origConfigure = nodeType.prototype.onConfigure;
         nodeType.prototype.onConfigure = function () {
             const ret = origConfigure?.apply(this, arguments);
+            sweepStaleIO(this);
             this.color = NODE_THEME.nodeColor;
             this.bgcolor = NODE_THEME.nodeBgColor;
             this.__fxFace?.sync();
