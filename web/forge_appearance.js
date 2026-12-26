@@ -9,6 +9,18 @@ import { processWildcards, MODES } from "./wildcard_processor.js";
 
 const NODE_THEME = { nodeColor: "#4D4091", nodeBgColor: "#1A1632", accentColor: "#7c5cff", width: 360 };
 
+// Re-apply the pack colors only while the node still shows what we last
+// forced (recorded in properties.fxThemeColors) — a manually picked color wins.
+const fxApplyNodeTheme = (node) => {
+    const forced = (node.properties?.fxThemeColors || "").split("|");
+    if (!node.color || node.color === forced[0] || node.color === NODE_THEME.nodeColor)
+        node.color = NODE_THEME.nodeColor;
+    if (!node.bgcolor || node.bgcolor === forced[1] || node.bgcolor === NODE_THEME.nodeBgColor)
+        node.bgcolor = NODE_THEME.nodeBgColor;
+    node.properties = node.properties || {};
+    node.properties.fxThemeColors = `${NODE_THEME.nodeColor}|${NODE_THEME.nodeBgColor}`;
+};
+
 const findWidget = (node, name) => node.widgets?.find((w) => w.name === name);
 
 function buildFace(node) {
@@ -207,8 +219,7 @@ app.registerExtension({
             const ret = origCreated?.apply(this, arguments);
             injectForgeTheme();
 
-            this.color = NODE_THEME.nodeColor;
-            this.bgcolor = NODE_THEME.nodeBgColor;
+            fxApplyNodeTheme(this);
             this.size = this.size || [NODE_THEME.width, 80];
             this.size[0] = Math.max(this.size[0], NODE_THEME.width);
 
@@ -226,8 +237,7 @@ app.registerExtension({
         nodeType.prototype.onConfigure = function () {
             const ret = origConfigure?.apply(this, arguments);
             sweepStaleIO(this);
-            this.color = NODE_THEME.nodeColor;
-            this.bgcolor = NODE_THEME.nodeBgColor;
+            fxApplyNodeTheme(this);
             this.__fxFace?.sync();
             return ret;
         };
