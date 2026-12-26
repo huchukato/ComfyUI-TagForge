@@ -1,7 +1,7 @@
 # ComfyUI-TagForge
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/huchukato/ComfyUI-TagForge/main/site.jpg" alt="ComfyUI-TagForge" width="100%" />
+  <img src="https://raw.githubusercontent.com/huchukato/ComfyUI-TagForge/main/img/tagforge-site.jpg" alt="ComfyUI-TagForge" width="100%" />
 </p>
 
 [![ComfyUI](https://img.shields.io/badge/ComfyUI-Extension-blue?logo=comfyui&style=for-the-badge)](https://github.com/comfyanonymous/ComfyUI)
