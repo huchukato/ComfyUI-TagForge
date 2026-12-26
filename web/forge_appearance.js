@@ -7,7 +7,7 @@ import { processWildcards, MODES } from "./wildcard_processor.js";
 // widget textarea), seed + control seg, mode seg, result box, settings section.
 // Widgets stay alive underneath (hidden) so workflows serialize unchanged.
 
-const NODE_THEME = { nodeColor: "#342b63", nodeBgColor: "#221c3f", accentColor: "#7c5cff", width: 360 };
+const NODE_THEME = { nodeColor: "#4D4091", nodeBgColor: "#1A1632", accentColor: "#7c5cff", width: 360 };
 
 const findWidget = (node, name) => node.widgets?.find((w) => w.name === name);
 
