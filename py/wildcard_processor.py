@@ -46,7 +46,7 @@ class WildcardProcessorNode:
         }
 
     RETURN_TYPES = (IO.STRING, IO.STRING)
-    RETURN_NAMES = ("processed_text", "negative")
+    RETURN_NAMES = ("positive", "negative")
     FUNCTION = "process_wildcards"
     CATEGORY = "⚒️ TagForge"
 

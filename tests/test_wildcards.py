@@ -110,7 +110,7 @@ class WildcardTests(unittest.TestCase):
         self.assertEqual((positive, negative), ("1girl", ""))
         positive, negative = module.WildcardProcessorNode.apply_model_preset("", "None")
         self.assertEqual((positive, negative), ("", ""))
-        self.assertEqual(module.WildcardProcessorNode.RETURN_NAMES, ("processed_text", "negative"))
+        self.assertEqual(module.WildcardProcessorNode.RETURN_NAMES, ("positive", "negative"))
         options = module.WildcardProcessorNode.INPUT_TYPES()["optional"]["base_model"][0]
         self.assertEqual(options, ["None", "Pony", "Illustrious"])
 
