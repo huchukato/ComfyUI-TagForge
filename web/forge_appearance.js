@@ -178,7 +178,7 @@ function buildFace(node) {
 // WildcardProcessor declares no socket inputs — every entry in node.inputs is
 // a stale remnant (widget-to-input experiments, older saves). Drop them all;
 // outputs are whitelisted and reindexed after removals.
-const VALID_OUT = /^(processed_text|negative)$/;
+const VALID_OUT = /^(positive|negative)$/;
 function sweepStaleIO(node) {
     for (let i = (node.inputs ?? []).length - 1; i >= 0; i--) {
         node.removeInput(i);
